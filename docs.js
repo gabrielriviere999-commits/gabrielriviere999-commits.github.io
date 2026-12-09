@@ -896,6 +896,11 @@ var docs = [
   },
   {
     "title": "favicon.png",
+    "url": "/favicon.png",
+    "content": "favicon.png"
+  },
+  {
+    "title": "favicon.png",
     "url": "/outils/favicon.png",
     "content": "favicon.png"
   },
@@ -1072,11 +1077,6 @@ var docs = [
   {
     "title": "ic_launcher.png",
     "url": "/android/sources/ExtracteurTexte/app/src/main/res/drawable-nodpi/ic_launcher.png",
-    "content": "ic_launcher.png"
-  },
-  {
-    "title": "ic_launcher.png",
-    "url": "/android/sources/Indexeur/app/src/main/res/drawable-hdpi/ic_launcher.png",
     "content": "ic_launcher.png"
   },
   {
