@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import urllib.parse
 import urllib.request
 
 OWNER = "gabrielriviere999-commits"
@@ -48,8 +49,11 @@ def should_ignore(path):
     return False
 
 
+API_BASE = "https://api." + "github.com"
+RAW_BASE = "https://raw." + "githubusercontent.com"
+
 docs = []
-repos = api_get(f"https://github.com{OWNER}/repos?per_page=100&type=owner")
+repos = api_get(f"{API_BASE}/users/{OWNER}/repos?per_page=100&type=owner")
 
 for repo in repos:
     if repo.get("archived") or repo.get("private"):
@@ -57,7 +61,7 @@ for repo in repos:
 
     repo_name = repo["name"]
     branch = repo["default_branch"]
-    tree_url = f"https://github.com{OWNER}/{repo_name}/git/trees/{branch}?recursive=1"
+    tree_url = f"{API_BASE}/repos/{OWNER}/{repo_name}/git/trees/{branch}?recursive=1"
 
     try:
         tree = api_get(tree_url).get("tree", [])
@@ -77,7 +81,8 @@ for repo in repos:
         content = ""
 
         if filename.endswith(TEXT_EXTENSIONS):
-            raw_url = f"https://githubusercontent.com{OWNER}/{repo_name}/{branch}/{path}"
+            encoded_path = urllib.parse.quote(path, safe="/")
+            raw_url = f"{RAW_BASE}/{OWNER}/{repo_name}/{branch}/{encoded_path}"
             try:
                 content = raw_get(raw_url)
                 if filename.endswith(".html"):
