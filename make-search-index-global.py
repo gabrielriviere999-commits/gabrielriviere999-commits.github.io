@@ -95,6 +95,7 @@ for repo in repos:
 
         docs.append({
             "title": filename,
+            "path": path,
             "url": url,
             "content": safe_content,
         })

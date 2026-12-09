@@ -52,6 +52,7 @@ function doSearch() {
     if (docs[i].content.toLowerCase().indexOf(q) !== -1) {
       out += "<li>"
           + "<a href='" + docs[i].url + "' target='_self'>" + docs[i].title + "</a>"
+          + "<br><small style='color:#888;'>" + docs[i].path + "</small>"
           + " <a href='" + docs[i].url + "' download>[↓]</a>"
           + "</li>";
       found++;
