@@ -1611,11 +1611,6 @@ var docs = [
   },
   {
     "title": "make-search-index.py",
-    "url": "/outils/make-search-index.py",
-    "content": "make-search-index.py"
-  },
-  {
-    "title": "make-search-index.py",
     "url": "/portfolio/make-search-index.py",
     "content": "make-search-index.py"
   },
