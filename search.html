@@ -46,7 +46,13 @@ hr{border:1px inset #33b5e5;}
 <script>
 var STORAGE_KEY = "recherche_global_storage";
 function doSearch() {
-  var q = document.getElementById("search").value.toLowerCase();
+  var q = document.getElementById("search").value.trim().toLowerCase();
+  if (q === "") {
+    document.getElementById("count").textContent = "";
+    document.getElementById("results").innerHTML = "";
+    sessionStorage.removeItem(STORAGE_KEY);
+    return;
+  }
   var out = "<ul>";
   var found = 0;
   for (var i = 0; i < docs.length; i++) {
