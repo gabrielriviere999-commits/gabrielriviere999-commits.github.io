@@ -11,6 +11,11 @@ var docs = [
   },
   {
     "title": "404.html",
+    "url": "/linux/404.html",
+    "content": "404.html Redirection… Redirection… Si la redirection automatique ne fonctionne pas, cliquez ici : https://gabrielriviere999-commits.github.io"
+  },
+  {
+    "title": "404.html",
     "url": "/ocr/404.html",
     "content": "404.html Redirection… Redirection… Si la redirection automatique ne fonctionne pas, cliquez ici : https://gabrielriviere999-commits.github.io"
   },
@@ -41,7 +46,7 @@ var docs = [
   },
   {
     "title": "activer-python-pour-geany.txt",
-    "url": "/portfolio/astuces/linux/activer-python-pour-geany.txt",
+    "url": "/linux/documentations/activer-python-pour-geany.txt",
     "content": "activer-python-pour-geany.txt Si l'exécution de code python dans geany ne fonctionne pas : sudo apt update sudo apt install python-is-python3"
   },
   {
@@ -111,7 +116,7 @@ var docs = [
   },
   {
     "title": "ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt",
-    "url": "/portfolio/astuces/linux/ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt",
+    "url": "/linux/documentations/ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt",
     "content": "ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt Le paquet nemo-actions n'est plus fourni via les dépôts Mint/Ubuntu 22.04. Mais les actions personnalisées Nemo existent toujours — il faut simplement les créer manuellement. --- ## Solution garantie (sans paquet à installer) Nous allons créer une action Nemo à la main. C'est propre, officiel, et 100 % compatible avec Nemo sur Linux Mint 21.3. --- ## 1. Créer le dossier des actions Nemo mkdir -p ~/.local/share/nemo/actions --- ## 2. Créer l'action \"Envoyer par Bluetooth\" Ouvre un éditeur de texte : nano ~/.local/share/nemo/actions/envoyer-bluetooth.nemo_action Colle exactement ceci : [Nemo Action] Name=Envoyer par Bluetooth Comment=Envoyer le(s) fichier(s) sélectionné(s) via Bluetooth Exec=blueman-sendto %F Icon=bluetooth Selection=any Extensions=any; Sauvegarde : Ctrl X Y Entrée --- ## 3. Redémarrer Nemo nemo -q Puis rouvre l'explorateur de fichiers. --- ## Résultat - Sélectionne un ou plusieurs fichiers - Clic droit → \"Envoyer par Bluetooth\" - La fenêtre Blueman s'ouvre Note importante Cette méthode ajoute l'action au menu contextuel, mais pas dans la barre d'outils (limitation actuelle de Nemo sans extensions C). --- ## Vérification rapide Assure-toi que Blueman est bien installé : which blueman-sendto Si rien ne s'affiche : sudo apt install blueman --- ## Bonus : bouton \"presque comme un vrai\" Si tu veux un accès encore plus rapide : ajoute un raccourci clavier vers : blueman-sendto %F --- ## En résumé - nemo-actions supprimé → normal - actions Nemo toujours supportées - méthode manuelle = solution officielle - fonctionne sur Mint 21.3"
   },
   {
@@ -216,6 +221,11 @@ var docs = [
   },
   {
     "title": "arbo.html",
+    "url": "/linux/arbo.html",
+    "content": "arbo.html Arborescence Dossiers : 6, Fichiers : 32 linux/ ├── documentations/ │ ├── activer-python-pour-geany.txt [↓] │ ├── ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt [↓] │ ├── coller-du-texte-dans-des-vm.txt [↓] │ ├── configurer-samba.txt [↓] │ ├── correction-probleme-fichiers-coupes.txt [↓] │ ├── demarrer-serveur-python-local.txt [↓] │ ├── installer-goldendict.txt [↓] │ ├── installer-mxlinux-en-dualboot.txt [↓] │ ├── installer-ocr-capture.txt [↓] │ ├── installer-ocr-converter.txt [↓] │ ├── installer-recoll.txt [↓] │ ├── installer-steam-sur-linux.txt [↓] │ ├── multitache.txt [↓] │ ├── nettoyer-linux.txt [↓] │ └── quelques-applications-linux.txt [↓] ├── scripts/ │ ├── change-rotation/ │ │ ├── rotate-inverted.sh [↓] │ │ ├── rotate-left.sh [↓] │ │ ├── rotate-normal.sh [↓] │ │ └── rotate-right.sh [↓] │ ├── changeurs-casse/ │ │ ├── inverser-casse.py [↓] │ │ ├── majuscule.py [↓] │ │ └── minuscule.py [↓] │ ├── opacite-fenetre/ │ │ ├── opaque.sh [↓] │ │ └── transparence20.sh [↓] │ ├── tableau-csv/ │ │ ├── configurateur.py [↓] │ │ └── tableau-csv.py [↓] │ ├── coller-tapper-clipboard.sh [↓] │ ├── ocr-batch.sh [↓] │ └── ocr-capture.sh [↓] ├── 404.html [↓] ├── LICENSE [↓] └── make-arbo.py [↓] [Copier] linux/ ├── documentations/ │ ├── activer-python-pour-geany.txt │ ├── ajouter-envoyer-vers-bluetooth-sur-linux-mint.txt │ ├── coller-du-texte-dans-des-vm.txt │ ├── configurer-samba.txt │ ├── correction-probleme-fichiers-coupes.txt │ ├── demarrer-serveur-python-local.txt │ ├── installer-goldendict.txt │ ├── installer-mxlinux-en-dualboot.txt │ ├── installer-ocr-capture.txt │ ├── installer-ocr-converter.txt │ ├── installer-recoll.txt │ ├── installer-steam-sur-linux.txt │ ├── multitache.txt │ ├── nettoyer-linux.txt │ └── quelques-applications-linux.txt ├── scripts/ │ ├── change-rotation/ │ │ ├── rotate-inverted.sh │ │ ├── rotate-left.sh │ │ ├── rotate-normal.sh │ │ └── rotate-right.sh │ ├── changeurs-casse/ │ │ ├── inverser-casse.py │ │ ├── majuscule.py │ │ └── minuscule.py │ ├── opacite-fenetre/ │ │ ├── opaque.sh │ │ └── transparence20.sh │ ├── tableau-csv/ │ │ ├── configurateur.py │ │ └── tableau-csv.py │ ├── coller-tapper-clipboard.sh │ ├── ocr-batch.sh │ └── ocr-capture.sh ├── 404.html ├── LICENSE └── make-arbo.py"
+  },
+  {
+    "title": "arbo.html",
     "url": "/ocr/arbo.html",
     "content": "arbo.html Arborescence Dossiers : 4, Fichiers : 11 ocr/ ├── libs/ │ └── tesseract/ │ ├── core/ │ │ ├── tesseract-core-lstm.wasm.js [↓] │ │ ├── tesseract-core-simd-lstm.wasm.js [↓] │ │ ├── tesseract-core-simd.wasm.js [↓] │ │ └── tesseract-core.wasm.js [↓] │ ├── tesseract.min.js [↓] │ └── worker.min.js [↓] ├── tessdata/ │ ├── eng.traineddata.gz [↓] │ └── fra.traineddata.gz [↓] ├── index.html [↓] ├── install_tesseract.py [↓] └── make-arbo.py [↓] [Copier] ocr/ ├── libs/ │ └── tesseract/ │ ├── core/ │ │ ├── tesseract-core-lstm.wasm.js │ │ ├── tesseract-core-simd-lstm.wasm.js │ │ ├── tesseract-core-simd.wasm.js │ │ └── tesseract-core.wasm.js │ ├── tesseract.min.js │ └── worker.min.js ├── tessdata/ │ ├── eng.traineddata.gz │ └── fra.traineddata.gz ├── index.html ├── install_tesseract.py └── make-arbo.py"
   },
@@ -237,7 +247,7 @@ var docs = [
   {
     "title": "astuces.html",
     "url": "/portfolio/astuces.html",
-    "content": "astuces.html Astuces ≡ Accueil BTS Stages Astuces Astuces Cette page rassemble des documentations, outils utilisables directement dans le navigateur, scripts, et applications. Si ce travail vous est utile, vous pouvez le soutenir grâce à un don volontaire. Cela m'aide à continuer à tester, améliorer et ajouter d'autres ressources. 💙 Faire un don via PayPal Linux - Choisir une slide - > □ ↓ Télécharger Scripts Linux... Scripts Linux ocr-batch.sh ocr-capture.sh coller-tapper-clipboard.sh tableau-clipboard-linux.py minuscule-linux.py majuscule-linux.py inverser-casse-linux.py transparence20.sh opaque.sh change-rotation.zip Android Dépôt GitHub Arborescence Autre OS... Windows tableau-clipboard-windows.py minuscule-windows.py majuscule-windows.py inverser-casse-windows.py macOS tableau-clipboard-macos.py minuscule-macos.py majuscule-macos.py inverser-casse-macos.py Outils HTML"
+    "content": "astuces.html Astuces ≡ Accueil BTS Stages Astuces Astuces Cette page rassemble des documentations, outils utilisables directement dans le navigateur, scripts, et applications. Si ce travail vous est utile, vous pouvez le soutenir grâce à un don volontaire. Cela m'aide à continuer à tester, améliorer et ajouter d'autres ressources. 💙 Faire un don via PayPal Linux - Choisir une slide - > □ ↓ Dépôt GitHub Arborescence Android Dépôt GitHub Arborescence Autre OS... Windows tableau-clipboard-windows.py minuscule-windows.py majuscule-windows.py inverser-casse-windows.py macOS tableau-clipboard-macos.py minuscule-macos.py majuscule-macos.py inverser-casse-macos.py Outils HTML"
   },
   {
     "title": "BarreVignettes.java",
@@ -575,11 +585,6 @@ var docs = [
     "content": "CaptureService.java"
   },
   {
-    "title": "change-rotation.zip",
-    "url": "/portfolio/astuces/linux/scripts/change-rotation.zip",
-    "content": "change-rotation.zip"
-  },
-  {
     "title": "checklist-permissions-tomcat9.txt",
     "url": "/portfolio/stage-bts2/checklist-permissions-tomcat9.txt",
     "content": "checklist-permissions-tomcat9.txt Checklist permissions Tomcat9 # 1. Donner les droits complets à www-data sur tout Tomcat sudo chown -R www-data:www-data /opt/tomcat9 # 2. Rendre les scripts exécutables sudo chmod +x /opt/tomcat9/bin/*.sh # 3. Créer et donner les droits sur le fichier PID sudo touch /opt/tomcat9/tomcat.pid sudo chown www-data:www-data /opt/tomcat9/tomcat.pid # 4. Créer et donner les droits sur le fichier de log catalina.out sudo touch /opt/tomcat9/logs/catalina.out sudo chown www-data:www-data /opt/tomcat9/logs/catalina.out # 5. Vérifier les répertoires nécessaires sudo chown -R www-data:www-data /opt/tomcat9/logs /opt/tomcat9/temp /opt/tomcat9/work /opt/tomcat9/webapps /opt/tomcat9/conf /opt/tomcat9/lib # 6. Ajuster les permissions pour lecture/écriture sudo chmod -R 770 /opt/tomcat9/logs /opt/tomcat9/temp /opt/tomcat9/work /opt/tomcat9/webapps sudo chmod -R 750 /opt/tomcat9/conf /opt/tomcat9/lib sudo systemctl daemon-reload sudo systemctl restart tomcat9 sudo systemctl status tomcat9 --no-pager"
@@ -631,12 +636,12 @@ var docs = [
   },
   {
     "title": "coller-du-texte-dans-des-vm.txt",
-    "url": "/portfolio/astuces/linux/coller-du-texte-dans-des-vm.txt",
+    "url": "/linux/documentations/coller-du-texte-dans-des-vm.txt",
     "content": "coller-du-texte-dans-des-vm.txt Pour coller du texte dans une VM, il faut le coller en utilisant une méthode de frappe simulée. Installer xdotool Installer xclip ou xsel Créer un fichier coller-tapper-clipboard.sh Coller le contenu de ce script ou le télécharger dans Script. Ouvrir un terminal : chmod +x coller-tapper-clipboard.sh On peut ajouter ce fichier à la barre des tâches et/ou un raccourci clavier. Il faut copier le texte voulu dans le presse papier, puis exécuter le fichier et enfin cliquer dans la VM et le texte est tappé automatiquement. Si vous attendez 5 secondes après avoir exécuté le script mais sans avoir cliqué dans la fenêtre, vous quittez le script. Note : vers certaines VM comme Windows ou des linux sans interface graphique, (n'utilisant pas X11), des caractères comme < et > peuvent poser problèmes, il faut les remplacer par d'autres caractères (ex : GGG et DDD) avant de copier, puis après avoir collé il faut les remplacer par les caractères voulus (< et >). xfce4-popup-clipman est la commande pour ouvrir le menu du presse papiers (clipman). Vous pouvez l'associer à un raccourci clavier comme Win + V"
   },
   {
     "title": "coller-tapper-clipboard.sh",
-    "url": "/portfolio/astuces/linux/scripts/coller-tapper-clipboard.sh",
+    "url": "/linux/scripts/coller-tapper-clipboard.sh",
     "content": "coller-tapper-clipboard.sh"
   },
   {
@@ -685,8 +690,13 @@ var docs = [
     "content": "ColorTileService.java"
   },
   {
+    "title": "configurateur.py",
+    "url": "/linux/scripts/tableau-csv/configurateur.py",
+    "content": "configurateur.py"
+  },
+  {
     "title": "configurer-samba.txt",
-    "url": "/portfolio/astuces/linux/configurer-samba.txt",
+    "url": "/linux/documentations/configurer-samba.txt",
     "content": "configurer-samba.txt Configuration d'un partage Samba sur MX Linux 1. Installer Samba (si ce n'est pas déjà fait) sudo apt update sudo apt install samba 2. Créer le dossier à partager mkdir -p /home/mxlinux/partage chmod 777 /home/mxlinux/partage 3. Modifier le fichier de configuration Samba Ouvre le fichier : sudo nano /etc/samba/smb.conf Ajoute ou remplace le contenu par : [global] workgroup = WORKGROUP server string = MX Linux Samba Server netbios name = MXLINUX usershare path = /var/lib/samba/usershares usershare max shares = 100 usershare allow guests = yes usershare owner only = false name resolve order = bcast host local master = yes preferred master = yes os level = 255 map to guest = Bad User [monpartage] comment = Dossier partagé path = /home/mxlinux/partage browseable = yes writable = yes guest ok = yes create mask = 0777 directory mask = 0777 Enregistre avec Ctrl + O, puis quitte avec Ctrl + X. 4. Redémarrer Samba sudo service smbd restart 5. Ouvrir les ports du pare-feu (si UFW est actif) sudo ufw allow 137,138/udp sudo ufw allow 139,445/tcp Créer un utilisateur Samba (optionnel mais recommandé) Si tu veux un accès sécurisé avec identifiants : sudo smbpasswd -a mxlinux → Tu définis un mot de passe Samba pour l'utilisateur mxlinux. Accéder au partage depuis MiXplorer (Android) Paramètres à entrer : Champ : Valeur à entrer Server : Adresse IP de ton PC MX Linux Port : 445 User : mxlinux ou guest Password : Mot de passe Samba ou vide si invité Path : monpartage Résolution des problèmes - Lecture seule : vérifie writable = yes et les permissions du dossier (chmod 777) - Demande de mot de passe : utilise map to guest = Bad User et guest ok = yes - Deux partages visibles : supprime les doublons avec net usershare delete partage - Pas visible sur le réseau : vérifie browseable = yes et que le pare-feu autorise Samba"
   },
   {
@@ -711,7 +721,7 @@ var docs = [
   },
   {
     "title": "correction-probleme-fichiers-coupes.txt",
-    "url": "/portfolio/astuces/linux/correction-probleme-fichiers-coupes.txt",
+    "url": "/linux/documentations/correction-probleme-fichiers-coupes.txt",
     "content": "correction-probleme-fichiers-coupes.txt Sur linux, il peut arriver que des photos et autres soient coupés sur des stockages exfat, fat32 et peut-étre d'autres. Les NTFS ne semblent pas impactés. Pour limiter le problème, il faut installer gnome-disk-utility. Cliquer sur le disque en question, puis la partition. Cliquer sur les rouages Options de partition supplémentaires. Cliquer sur Modifier les options de montage... Éteindre l'interrupteur Réglages par défaut de la session utilisateur. Et mettre ces options : nosuid,nodev,nofail,noauto,x-gvfs-show,uid=1000,gid=1000,umask=022,sync Attention au nom et à UUID Point de montage : /media/mxlinux/YOSHI S'identifier comme : UUID=3864-6162 Maintenant il faut démonter la clé, la débrancher, la rebrancher et remonter. Et lorsque vous copierez des fichiers, il y aura parfois des erreurs comme erreur d'entrée/sortie. Il faudra cliquer sur Réessayer puis Appliquer l'action à tous les fichiers et dossiers et Remplacer."
   },
   {
@@ -786,7 +796,7 @@ var docs = [
   },
   {
     "title": "demarrer-serveur-python-local.txt",
-    "url": "/portfolio/astuces/linux/demarrer-serveur-python-local.txt",
+    "url": "/linux/documentations/demarrer-serveur-python-local.txt",
     "content": "demarrer-serveur-python-local.txt Démarrer un serveur python local Sur la machine hôte : cd L'emplacement souhaité ou clic droit ouvrir dans un terminal sudo ufw allow 8000/tcp ip a python3 -m http.server 8000 --bind 0.0.0.0 Sur la machine cliente : http://ADRESSE_IP:8000"
   },
   {
@@ -1271,7 +1281,7 @@ var docs = [
   },
   {
     "title": "installer-goldendict.txt",
-    "url": "/portfolio/astuces/linux/installer-goldendict.txt",
+    "url": "/linux/documentations/installer-goldendict.txt",
     "content": "installer-goldendict.txt ## 1. Installer GoldenDict (lecteur de dictionnaire hors ligne) sudo apt update sudo apt install goldendict * Lance-le via le menu ou avec la commande : goldendict --- ## 2. Installer un dictionnaire français complet ### a) Créer le dossier pour les dictionnaires mkdir -p ~/dicos/fr_dict ### b) Télécharger le dictionnaire Va sur : https://www.reader-dict.com/download/fr Télécharge \"StarDict Full version\" dict-fr-fr.zip dans ton dossier Téléchargements ### c) Décompresser le dictionnaire cd ~/dicos/fr_dict unzip ~/Téléchargements/dict-fr-fr.zip * Après décompression, tu devrais voir plusieurs fichiers : dict-fr-fr.idx dict-fr-fr.dict.dz dict-fr-fr.ifo --- ## 3. Ajouter le dictionnaire à GoldenDict 1. Ouvre GoldenDict → Édition → Dictionnaires → Ajouter... → Dossier 2. Sélectionne le dossier : ~/dicos/fr_dict 3. GoldenDict indexera automatiquement les fichiers 4. Assure-toi que le dictionnaire est coché dans la liste des dictionnaires actifs --- ## 4. Ajouter un dictionnaire Français ↔ Anglais (optionnel) Pour avoir la traduction hors ligne : 1. Télécharge FreeDict Français → Anglais : https://freedict.org/en/download/ 2. Décompresse-le dans un dossier, par exemple : mkdir -p ~/dicos/fra-eng tar xvjf freedict-fra-eng-*.tar.bz2 -C ~/dicos/fra-eng 3. Ajoute le dossier dans GoldenDict (Édition → Dictionnaires → Ajouter → Dossier) 4. Répète la même opération pour Anglais → Français si nécessaire --- ## 5. Configurer pour une utilisation 100 % hors ligne Cliquer sur l'icône du dictionnaire située à droite de la barre d'outils --- ## 6. Tester Tape un mot français dans GoldenDict Il devrait chercher dans dict-fr-fr Pour traduire, tape un mot français et il utilisera le dictionnaire FreeDict Français ↔ Anglais --- ## 7. Astuce pratique Tu peux organiser tous tes dictionnaires dans ~/dicos/ : ~/dicos/fr_dict/ # dict-fr-fr ~/dicos/fra-eng/ # FreeDict FR→EN ~/dicos/eng-fra/ # FreeDict EN→FR Ainsi, GoldenDict les reconnaîtra tous facilement --- Résultat final : Dictionnaire français moderne complet (~2 M mots) Traduction français ↔ anglais hors ligne Recherche 100 % locale Pas besoin d'internet pour chercher des mots"
   },
   {
@@ -1286,22 +1296,22 @@ var docs = [
   },
   {
     "title": "installer-mxlinux-en-dualboot.txt",
-    "url": "/portfolio/astuces/linux/installer-mxlinux-en-dualboot.txt",
+    "url": "/linux/documentations/installer-mxlinux-en-dualboot.txt",
     "content": "installer-mxlinux-en-dualboot.txt Voici une documentation complète pour t'aider à créer une partition de 50 Go sur Windows, même si l'outil de gestion des disques ne te propose qu'un espace réduit. Elle inclut les étapes pour désactiver les fichiers système qui bloquent la réduction du volume, sans installer de logiciel tiers. Créer une nouvelle partition de 50 Go sur un disque Windows, malgré une limitation apparente à 4 Go dans l'outil de gestion des disques. Étapes détaillées : 1. Vérifier l'espace libre - Ouvre l'Explorateur de fichiers → clic droit sur le disque C: → Propriétés. - Vérifie que tu as bien au moins 50 Go d'espace libre. 2. Désactiver les fichiers système bloquants Certains fichiers système ne peuvent pas être déplacés facilement, ce qui empêche Windows de réduire le volume. a. Désactiver la veille prolongée (fichier hiberfil.sys) - Ouvre Invite de commandes en tant qu'administrateur. - Tape : powercfg -h off - Cela supprime le fichier hiberfil.sys, souvent très volumineux. b. Désactiver la restauration du système - Ouvre Panneau de configuration → Système → Protection du système. - Sélectionne le disque C: → clique sur Configurer. - Coche Désactiver la protection du système → Appliquer. c. Désactiver le fichier d'échange (mémoire virtuelle) - Ouvre Paramètres système avancés → onglet Avancé → section Performances → Paramètres. - Onglet Avancé → Mémoire virtuelle → Modifier. - Décoche Gestion automatique → sélectionne le disque C: → coche Aucun fichier d'échange → Définir → OK. Redémarre ton PC après ces modifications pour libérer l'espace contigu. 3. Réduire le volume avec \"Gestion des disques\" - Appuie sur Win + X → Gestion des disques. - Clic droit sur le disque C: → Réduire le volume. - Windows te proposera la taille maximale possible. Tu devrais maintenant pouvoir réduire jusqu'à 50 Go. - Une fois réduit, tu verras un espace non alloué. - Clic droit dessus → Nouveau volume simple → suis l'assistant pour créer ta partition. 4. Réactiver les fonctions système (optionnel mais recommandé) a. Veille prolongée powercfg -h on b. Restauration du système - Retourne dans Protection du système → Configurer → coche Activer la protection du système. c. Fichier d'échange - Retourne dans Mémoire virtuelle → coche Gestion automatique → OK. Astuce bonus : Défragmentation - Tape Défragmenter dans le menu Démarrer. - Lance l'outil sur le disque C: → clique sur Optimiser. Cela aide à regrouper les fichiers et libérer de l'espace contigu. Résultat attendu : Tu devrais maintenant pouvoir créer une partition de 50 Go sans installer de logiciel tiers. ## Installation de MX Linux en dual-boot avec Windows (UEFI) ### Objectif Installer MX Linux sur une partition dédiée, en mode UEFI, sans écraser Windows Boot Manager, afin de pouvoir choisir le système à démarrer via le BIOS/UEFI. ### Prérequis Un PC avec Windows déjà installé en mode UEFI - Une partition libre ou non allouée d'au moins 20-60 Go - Une clé USB bootable avec MX Linux - Le BIOS configuré en mode UEFI (pas Legacy/CSM) ### Étapes détaillées #### 1. Créer une partition pour MX Linux Depuis Windows : - Ouvre le Gestionnaire de disques - Réduis la partition Windows pour libérer de l'espace (ex. 60 Go) - Laisse cet espace non alloué (ne le formate pas) #### 2. Démarrer sur la clé USB MX Linux Redémarre le PC - Accède au menu de démarrage (souvent F12, F10 ou ESC) - Choisis la clé USB en mode UEFI #### 3. Lancer l'installation personnalisée Depuis le bureau MX Linux live, lance \"Installer MX Linux\" - Choisis \"Installation personnalisée (Custom Install)\" #### 4. Préparer les partitions Dans l'installateur ou via GParted : Partition racine / : - Sélectionne la partition de 60 Go - Formate-la en ext4 - Point de montage : / - Coche \"Aligner sur MiB\" et \"Partition primaire\" si proposé Partition EFI (ESP) : - Repère la partition FAT32 de 100 Mo (souvent /dev/mmcblk0p1) - Ne la formate pas - Monte-la sur /boot/efi - Coche \"Preserve FAT32\" si proposé #### 5. Configurer GRUB Quand l'installateur demande où installer GRUB : - Choisis la partition Linux (ex. /dev/mmcblk0pX) - Ne choisis pas /dev/mmcblk0 (le disque entier) ### Après l'installation #### 6. Redémarrer et accéder au BIOS/UEFI Appuie sur la touche de boot (F12, ESC, etc.) - Tu verras deux entrées : - Windows Boot Manager - MX Linux (GRUB) #### 7. Choisir le système à démarrer Tu peux démarrer manuellement l'un ou l'autre - Ou changer l'ordre de démarrage dans le BIOS Si Windows n'apparait pas dans le menu GRUB : sudo nano /etc/default/grub décommenter GRUB_DISABLE_OS_PROBER=false sudo update-grub"
   },
   {
     "title": "installer-ocr-capture.txt",
-    "url": "/portfolio/astuces/linux/installer-ocr-capture.txt",
+    "url": "/linux/documentations/installer-ocr-capture.txt",
     "content": "installer-ocr-capture.txt OCR d'écran avec Flameshot et Tesseract sur MX Linux Prérequis : sudo apt update sudo apt install flameshot tesseract-ocr tesseract-ocr-fra xclip - flameshot : outil de capture d'écran interactif - tesseract-ocr : moteur de reconnaissance de texte - tesseract-ocr-fra : pack de langue française - xclip : pour copier le texte dans le presse-papiers Création du script OCR 1. Ouvre un terminal 2. Télécharger le script dans Script → ocr-capture.sh 3. Rends le script exécutable : chmod +x ~/ocr-capture.sh Utilisation du script Lance : ~/ocr-capture.sh - Une interface de sélection s'ouvre (Flameshot) - Tu sélectionnes une zone de l'écran - Le texte est extrait et copié automatiquement dans ton presse-papiers - Tu peux ensuite le coller avec Ctrl + V Ajouter un raccourci clavier 1. Ouvre Paramètres > Clavier > Raccourcis personnalisés 2. Clique sur Ajouter 3. Remplis : Nom : OCR Capture Commande : /home/nom_utilisateur/ocr-capture.sh Raccourci : par exemple Win + O Résultat Tu disposes maintenant d'un outil OCR rapide, fluide et précis : - OCR en français ou autre langue (modifie -l fra si besoin) - Fonctionne hors ligne - Très léger et personnalisable"
   },
   {
     "title": "installer-ocr-converter.txt",
-    "url": "/portfolio/astuces/linux/installer-ocr-converter.txt",
+    "url": "/linux/documentations/installer-ocr-converter.txt",
     "content": "installer-ocr-converter.txt Convertisseur PDF en PDF à texte (OCR) en utilisant le moteur Tesseract via OCRmyPDF, sans interface graphique. Prérequis : sudo apt update sudo apt install ocrmypdf tesseract-ocr tesseract-ocr-fra - ocrmypdf : outil principal pour appliquer l'OCR - tesseract-ocr : moteur de reconnaissance optique - tesseract-ocr-fra : langue française pour Tesseract Télécharger le script dans Script → ocr-batch.sh --- Fonctionnement 1. Le script vérifie et crée les dossiers nécessaires. 2. Il parcourt tous les fichiers .pdf dans pdf_input. 3. Pour chaque fichier, il applique l'OCR avec les options suivantes : --force-ocr : force l'OCR même si le PDF contient déjà du texte --rotate-pages : corrige l'orientation des pages --deskew : redresse les pages inclinées -l fra : utilise la langue française 4. Les fichiers convertis sont enregistrés dans pdf_output Utilisation 1. Place tes fichiers PDF dans pdf_input 2. Rends-le script exécutable : chmod +x ocr-batch.sh 3. Lance-le : ./ocr-batch.sh Résultat Tu obtiendras dans pdf_output des fichiers PDF avec une couche texte OCR, consultables et sélectionnables. --- Tu peux ajouter ton script ocr-batch.sh au menu des applications de MX Linux en créant un fichier .desktop Ajouter un script Bash au menu des applications MX Linux 1. Crée un fichier .desktop Ouvre un terminal et tape : nano ~/.local/share/applications/ocr-batch.desktop Colle ce contenu : [Desktop Entry] Type=Application Name=OCR Batch PDF Comment=Convertit tous les PDF du dossier en PDF texte OCR Exec=/home/nom_utilisateur/ocr-batch.sh Icon=accessories-text-editor Terminal=true Categories=Utility; Remplace /home/nom_utilisateur/ocr-batch.sh par ton chemin 2. Rends le script exécutable chmod +x /home/nom_utilisateur/ocr-batch.sh 3. Vérifie dans le menu - Ouvre le menu MX Linux - Cherche OCR Batch PDF - Clique dessus → ton script devrait s'exécuter dans un terminal Astuce : changer l'icône Tu peux remplacer Icon=accessories-text-editor par une autre icône disponible dans ton système, comme : Icon=utilities-terminal Icon=document-send Ou le chemin vers une icône personnalisée : Icon=/home/nom_utilisateur/ocr/icon.png"
   },
   {
     "title": "installer-recoll.txt",
-    "url": "/portfolio/astuces/linux/installer-recoll.txt",
+    "url": "/linux/documentations/installer-recoll.txt",
     "content": "installer-recoll.txt Installer Recoll (Recherche de documents par leurs contenus) sudo apt update sudo apt install recoll Formats déjà inclus : .txt, .html/.htm, .xml, .mail/.eml, .mbox +--------------------+---------------------+----------------------------------+ | Format à installer | Outil recommandé | Commande d'installation | +--------------------+---------------------+----------------------------------+ | .pdf | pdftotext (poppler) | sudo apt install poppler-utils | +--------------------+---------------------+----------------------------------+ | .doc/.docx | antiword, catdoc | sudo apt install antiword catdoc | +--------------------+---------------------+----------------------------------+ | .odt | odt2txt, unoconv | sudo apt install odt2txt | +--------------------+---------------------+----------------------------------+ | .xls/.xlsx | xls2csv, xlsx2csv | sudo apt install catdoc | +--------------------+---------------------+----------------------------------+ | .ppy/.pptx | catppt, pptx2txt | sudo apt install catdoc | +--------------------+---------------------+----------------------------------+ | .epub | ebook-tools | sudo apt install ebook-tools | +--------------------+---------------------+----------------------------------+ | .rtf | unrtf | sudo apt install unrtf | +--------------------+---------------------+----------------------------------+ Préférences > Indexation > Traitement des types MIME"
   },
   {
@@ -1321,7 +1331,7 @@ var docs = [
   },
   {
     "title": "installer-steam-sur-linux.txt",
-    "url": "/portfolio/astuces/linux/installer-steam-sur-linux.txt",
+    "url": "/linux/documentations/installer-steam-sur-linux.txt",
     "content": "installer-steam-sur-linux.txt INSTALLATION DE STEAM SUR MX LINUX 1) Activer l'architecture 32 bits sudo dpkg --add-architecture i386 sudo apt update 2) Installer les bibliothèques graphiques 32 bits sudo apt install libgl1-mesa-dri:i386 libgl1-mesa-glx:i386 3) Méthode A (recommandée) : Installer Steam depuis les dépôts MX/Debian sudo apt update sudo apt install steam → Lancer Steam depuis le menu. → Steam téléchargera automatiquement la version complète. 4) Méthode B (alternative) : Installer le .deb officiel de Valve Télécharger le fichier : https://repo.steampowered.com/steam/archive/stable/steam-launcher_latest-stable_all.deb Installer le fichier téléchargé : sudo apt install ./steam-launcher_latest-stable_all.deb → Lancer Steam depuis le menu. → Steam téléchargera automatiquement la version complète. 5) Activer Proton si pas activé (pour les jeux Windows) Dans Steam : - Ouvrir Paramètres - Aller dans \"Compatibilité\" - Cocher \"Activer Steam Play pour tous les titres\" - Choisir \"Proton Experimental\" ou \"Proton 8\" 6) (Optionnel) Installer GameMode pour de meilleures performances sudo apt install gamemode 7) Modifier les options de montage dans gnome-disk-utility Pour que l'utilisation de disque NTFS/exFAT externe fonctionne Remplacer nosuid,nodev,nofail,noauto,x-gvfs-show par nosuid,nodev,nofail,x-gvfs-show,uid=1000,gid=1000,umask=000"
   },
   {
@@ -1350,11 +1360,6 @@ var docs = [
     "content": "inverser-casse-android.py"
   },
   {
-    "title": "inverser-casse-linux.py",
-    "url": "/portfolio/astuces/linux/scripts/inverser-casse-linux.py",
-    "content": "inverser-casse-linux.py"
-  },
-  {
     "title": "inverser-casse-macos.py",
     "url": "/portfolio/astuces/autres-os/macos/inverser-casse-macos.py",
     "content": "inverser-casse-macos.py"
@@ -1363,6 +1368,11 @@ var docs = [
     "title": "inverser-casse-windows.py",
     "url": "/portfolio/astuces/autres-os/windows/inverser-casse-windows.py",
     "content": "inverser-casse-windows.py"
+  },
+  {
+    "title": "inverser-casse.py",
+    "url": "/linux/scripts/changeurs-casse/inverser-casse.py",
+    "content": "inverser-casse.py"
   },
   {
     "title": "item_application.xml",
@@ -1467,6 +1477,11 @@ var docs = [
   {
     "title": "LICENSE",
     "url": "/android/LICENSE",
+    "content": "LICENSE"
+  },
+  {
+    "title": "LICENSE",
+    "url": "/linux/LICENSE",
     "content": "LICENSE"
   },
   {
@@ -1585,11 +1600,6 @@ var docs = [
     "content": "majuscule-android.py"
   },
   {
-    "title": "majuscule-linux.py",
-    "url": "/portfolio/astuces/linux/scripts/majuscule-linux.py",
-    "content": "majuscule-linux.py"
-  },
-  {
     "title": "majuscule-macos.py",
     "url": "/portfolio/astuces/autres-os/macos/majuscule-macos.py",
     "content": "majuscule-macos.py"
@@ -1600,8 +1610,18 @@ var docs = [
     "content": "majuscule-windows.py"
   },
   {
+    "title": "majuscule.py",
+    "url": "/linux/scripts/changeurs-casse/majuscule.py",
+    "content": "majuscule.py"
+  },
+  {
     "title": "make-arbo.py",
     "url": "/android/make-arbo.py",
+    "content": "make-arbo.py"
+  },
+  {
+    "title": "make-arbo.py",
+    "url": "/linux/make-arbo.py",
     "content": "make-arbo.py"
   },
   {
@@ -1665,11 +1685,6 @@ var docs = [
     "content": "minuscule-android.py"
   },
   {
-    "title": "minuscule-linux.py",
-    "url": "/portfolio/astuces/linux/scripts/minuscule-linux.py",
-    "content": "minuscule-linux.py"
-  },
-  {
     "title": "minuscule-macos.py",
     "url": "/portfolio/astuces/autres-os/macos/minuscule-macos.py",
     "content": "minuscule-macos.py"
@@ -1680,13 +1695,18 @@ var docs = [
     "content": "minuscule-windows.py"
   },
   {
+    "title": "minuscule.py",
+    "url": "/linux/scripts/changeurs-casse/minuscule.py",
+    "content": "minuscule.py"
+  },
+  {
     "title": "mots-de-passes.txt",
     "url": "/portfolio/bts/mots-de-passes.txt",
     "content": "mots-de-passes.txt MOTS DE PASSES glpi : vboxuser/changeme Interface web : glpi/glpi MariaDB : glpigw/GabrielWissamSQLGLPI zabbix : vboxuser/changeme Interface web : Admin/zabbix MariaDB : vboxuser/changeme haproxyweb : vboxuser/changeme web1 : vboxuser/changeme web2 : vboxuser/changeme MariaDB : root/changeme phpmyadmin/changeme WinServer2025 : Administrateur/Groupe4Win2025 DSRM : groupe4@2025 fog : fog/changeme Interface web : fog/password vmmaster : vboxuser/changeme guacamole : vboxuser/changeme mysql-database: guacadb mysql-username: gabriel mysql-password: changeme Interface web : guacadmin/guacadmin"
   },
   {
     "title": "multitache.txt",
-    "url": "/portfolio/astuces/linux/multitache.txt",
+    "url": "/linux/documentations/multitache.txt",
     "content": "multitache.txt Pour changer la rotation d'écran tout en gardant les bonnes positions pour l'écran tactile sur XFCE : (GNOME ou KDE n'ont pas besoin de ces scripts, aller dans les paramètres suffit.) Vous pouvez exécuter un des scripts rotate-X.sh, télécharger dans Script → change-rotation.zip Avant de l'éxécuter, il faut trouver le nom du SCREEN et TOUCH. Trouver le nom de l'écran (SCREEN) : xrandr --query Vous verrez une ligne comme eDP-1 connected ... Quelques exemples : eDP-1, eDP-0, eDP, LVDS-1, LVDS Trouver le nom du/des périphérique(s) tactile(s) (TOUCH) : xinput list Vous devez repérer votre écran tactile, parfois dans Virtual core pointer Exemple : ELAN9009:00 04F3:2EC1 Pour exécuter les scripts : Ouvrir le terminal dans le dossier contenant les scripts chmod +x rotate-*.sh Vous pouvez ajouter les fichiers à votre barre d'outils ou raccourcis clavier. Lors de la déconnexion/arrêt/redémarrage, tout redevient à la normale. --- Rendre une fenetre transparente (Fonctionne aussi bien sur XFCE, GNOME, KDE et la plupart des environnements X11) Télécharger dans Script → tansparence20.sh et opaque.sh Ouvrir le terminal dans le dossier contenant les scripts chmod +x transparence20.sh chmod +x opaque.sh Vous pouvez ajouter les fichiers à votre barre d'outils ou raccourcis clavier. --- Lancer Firefox en mode multitouch (X11 / Xorg) : Commande : env MOZ_USE_XINPUT2=1 firefox"
   },
   {
@@ -1711,7 +1731,7 @@ var docs = [
   },
   {
     "title": "nettoyer-linux.txt",
-    "url": "/portfolio/astuces/linux/nettoyer-linux.txt",
+    "url": "/linux/documentations/nettoyer-linux.txt",
     "content": "nettoyer-linux.txt # Guide complet de nettoyage MX Linux *(Flatpak, APT, Steam, caches, noyaux)* ## 1. Vérifier l'espace utilisé dans /var Pour comprendre ce qui prend de la place : sudo du -sh /var/* | sort -h Le plus souvent, le dossier lourd est : /var/lib C'est normal : Flatpak stocke tout ici. --- # 2. Nettoyage Flatpak ## 2.1. Supprimer les runtimes inutilisés Flatpak garde des dépendances même après désinstallation d'applis (ex : Steam). Nettoyer : flatpak uninstall --unused --- ## 2.2. Nettoyer le dépôt OSTree (repo) C'est là que Steam laisse le plus de traces. sudo flatpak repair Cela supprime les objets inutiles dans : /var/lib/flatpak/repo --- ## 2.3. Vérifier les runtimes encore installés flatpak list --runtime Ce qui reste après nettoyage = utilisé par tes applis actuelles. --- ## 2.4. Supprimer les données utilisateur Flatpak Certaines applis laissent des dossiers dans ton home. Lister : du -sh ~/.var/app/* Supprimer un dossier d'une appli désinstallée : rm -rf ~/.var/app/ID_DE_L_APPLI --- # 3. Suppression complète des traces de Steam Steam en Flatpak laisse des traces à trois endroits. ## 3.1. Runtimes Steam (déjà supprimés par --unused) Steam utilisait Freedesktop 23.08, KDE 5.15, Mesa 23.x, etc. Tu les as déjà supprimés. --- ## 3.2. Données utilisateur Steam Vérifier : du -sh ~/.var/app/* Si tu vois : com.valvesoftware.Steam Supprimer : rm -rf ~/.var/app/com.valvesoftware.Steam --- ## 3.3. Dossiers Steam dans .local/share ou .steam du -sh ~/.local/share/Steam ls -la ~ | grep steam Supprimer si présent : rm -rf ~/.local/share/Steam rm -rf ~/.steam --- # 4. Nettoyage APT (MX Linux) ## 4.1. Voir les paquets orphelins sudo apt autoremove --dry-run Si la liste te semble correcte : sudo apt autoremove --- ## 4.2. Nettoyer le cache APT Voir la taille : du -sh /var/cache/apt/archives Nettoyer : sudo apt clean --- ## 4.3. Vérifier les paquets cassés sudo apt -f install --- # 5. Nettoyage des caches utilisateur (XFCE) Miniatures : rm -rf ~/.cache/thumbnails/* Cache général : rm -rf ~/.cache/* Tout se recrée automatiquement. --- # 6. Nettoyage des dossiers temporaires sudo rm -rf /tmp/* sudo rm -rf /var/tmp/* --- # 7. Vérifier les noyaux Linux inutiles Lister : dpkg --list | grep linux-image MX Linux garde parfois plusieurs noyaux. Tu peux supprimer les anciens, mais jamais le noyau en cours d'utilisation. --- # 8. Vérifier les gros dossiers dans ton home du -sh ~/* | sort -h Permet de repérer : - vidéos lourdes - dossiers oubliés - caches d'applications"
   },
   {
@@ -1726,12 +1746,12 @@ var docs = [
   },
   {
     "title": "ocr-batch.sh",
-    "url": "/portfolio/astuces/linux/scripts/ocr-batch.sh",
+    "url": "/linux/scripts/ocr-batch.sh",
     "content": "ocr-batch.sh"
   },
   {
     "title": "ocr-capture.sh",
-    "url": "/portfolio/astuces/linux/scripts/ocr-capture.sh",
+    "url": "/linux/scripts/ocr-capture.sh",
     "content": "ocr-capture.sh"
   },
   {
@@ -1746,7 +1766,7 @@ var docs = [
   },
   {
     "title": "opaque.sh",
-    "url": "/portfolio/astuces/linux/scripts/opaque.sh",
+    "url": "/linux/scripts/opacite-fenetre/opaque.sh",
     "content": "opaque.sh"
   },
   {
@@ -1941,7 +1961,7 @@ var docs = [
   },
   {
     "title": "quelques-applications-linux.txt",
-    "url": "/portfolio/astuces/linux/quelques-applications-linux.txt",
+    "url": "/linux/documentations/quelques-applications-linux.txt",
     "content": "quelques-applications-linux.txt Quelques applications : Pdf Arranger Changer l'ordre des pages d'un pdf Okular Visionneuse PDF Recoll Rechercher des documents par leur contenu Local Translate Traducteur hors ligne GoldenDict Lecteur de dictionnaire hors ligne QtQr Générateur de QR Codes Qalculate! Calculatrice scientifique ConvertAll Convertisseur d'unités Geany Éditeur de texte et exécuteur de script Krita Édition photo Gimp Édition photo Gpick Extraire le code couleur à l'écran XnView MP Convertisseur de photos et autres Gthumb Visionneuse de photos sView Visionneuse de photos 360° Kdenlive Montage vidéo HandBrake Compresseur vidéos et audios MeshViewer Visionneuse 3D de fichiers FBX, OBJ, GLTF et GLB Onboard Clavier virtuel SimpleScreenRecorder Enregistreur d'écran"
   },
   {
@@ -2048,6 +2068,26 @@ var docs = [
     "title": "ResultatDicteeReceiver.java",
     "url": "/android/sources/Clavier/app/src/main/java/com/gabriel/clavier/ResultatDicteeReceiver.java",
     "content": "ResultatDicteeReceiver.java"
+  },
+  {
+    "title": "rotate-inverted.sh",
+    "url": "/linux/scripts/change-rotation/rotate-inverted.sh",
+    "content": "rotate-inverted.sh"
+  },
+  {
+    "title": "rotate-left.sh",
+    "url": "/linux/scripts/change-rotation/rotate-left.sh",
+    "content": "rotate-left.sh"
+  },
+  {
+    "title": "rotate-normal.sh",
+    "url": "/linux/scripts/change-rotation/rotate-normal.sh",
+    "content": "rotate-normal.sh"
+  },
+  {
+    "title": "rotate-right.sh",
+    "url": "/linux/scripts/change-rotation/rotate-right.sh",
+    "content": "rotate-right.sh"
   },
   {
     "title": "routeur-et-switch.txt",
@@ -2395,11 +2435,6 @@ var docs = [
     "content": "tableau-clipboard-android.py"
   },
   {
-    "title": "tableau-clipboard-linux.py",
-    "url": "/portfolio/astuces/linux/scripts/tableau-clipboard-linux.py",
-    "content": "tableau-clipboard-linux.py"
-  },
-  {
     "title": "tableau-clipboard-macos.py",
     "url": "/portfolio/astuces/autres-os/macos/tableau-clipboard-macos.py",
     "content": "tableau-clipboard-macos.py"
@@ -2413,6 +2448,11 @@ var docs = [
     "title": "tableau-csv.html",
     "url": "/outils/tableau-csv.html",
     "content": "tableau-csv.html Tableau CSV Tableau CSV CSV Custom Plus TL: TM: TR: ML: MM: MR: BL: BM: BR: V : H : hBorderHeader : Exporter style Importer style Valider l'import Copier Fancy Custom Plus TL: TR: BL: BR: V : H : hBorderHeader : SEP : SEP_LEFT : SEP_RIGHT : Exporter style Importer style Valider l'import Copier Classique +-| Classique (en-tête) Pointillé .: Arrondi .-|:+' Ondulé ¤~¦ Unicode ╠═ Box ├─ Custom Custom Plus Fancy //=\\\\|| Fancy (en-tête) Fancy bubble o8(_)8O Fancy Custom Plus Markdown |- HTML BBCode Wikitable AsciiDoc Org‑mode LaTeX tabular JSON array YAML list Séparateur : Largeur max : Valeurs par défaut ? Aide • Séparateur : sépare les données du tableau en entrée. • Largeur max : les mots passent à la ligne dans la cellule, laisser vide pour supprimer la limite de largeur. Note : Les textes coupés sur plusieurs lignes sont fusionnés avec des espaces alors la conversion n'est pas totalement réversible. ⚠ Ne pas utiliser le même caractère ni | pour données et bordure verticale lors du passage tableau à CSV. • Pour un gros fichier, utiliser le bouton d'importation plutôt que les champs de texte, si le téléchargement auto ne se fait pas, cliquer sur télécharger table. Convertir en tableau Copier Inverser lignes et colonnes Effacer tout 12px Tableau Convertir en CSV Copier 12px ⓘ Unicode et Box : risque de décalages élevés pour l'affichage du tableau notamment sur Android. ⓘ Conversion en CSV limitée à : Fancy, Fancy (en-tête), Fancy bubble, Fancy Custom Plus"
+  },
+  {
+    "title": "tableau-csv.py",
+    "url": "/linux/scripts/tableau-csv/tableau-csv.py",
+    "content": "tableau-csv.py"
   },
   {
     "title": "tableau-html.html",
@@ -2491,7 +2531,7 @@ var docs = [
   },
   {
     "title": "transparence20.sh",
-    "url": "/portfolio/astuces/linux/scripts/transparence20.sh",
+    "url": "/linux/scripts/opacite-fenetre/transparence20.sh",
     "content": "transparence20.sh"
   },
   {
