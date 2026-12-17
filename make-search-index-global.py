@@ -8,7 +8,7 @@ OWNER = "gabrielriviere999-commits"
 ROOT_REPO = f"{OWNER}.github.io"
 OUTPUT_FILE = "docs.js"
 TEXT_EXTENSIONS = (".html", ".txt")
-IGNORE_FILES = {OUTPUT_FILE, "search.html"}
+IGNORE_FILES = {OUTPUT_FILE, "search.html", "arbo.html", "404.html"}
 IGNORE_DIRS = {"__pycache__"}
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
