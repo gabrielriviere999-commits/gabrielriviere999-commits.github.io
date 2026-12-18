@@ -1295,16 +1295,6 @@ var docs = [
     "content": "inverser-casse-android.py"
   },
   {
-    "title": "inverser-casse-macos.py",
-    "url": "/portfolio/astuces/autres-os/macos/inverser-casse-macos.py",
-    "content": "inverser-casse-macos.py"
-  },
-  {
-    "title": "inverser-casse-windows.py",
-    "url": "/portfolio/astuces/autres-os/windows/inverser-casse-windows.py",
-    "content": "inverser-casse-windows.py"
-  },
-  {
     "title": "inverser-casse.py",
     "url": "/linux/scripts/changeurs-casse/inverser-casse.py",
     "content": "inverser-casse.py"
@@ -1535,16 +1525,6 @@ var docs = [
     "content": "majuscule-android.py"
   },
   {
-    "title": "majuscule-macos.py",
-    "url": "/portfolio/astuces/autres-os/macos/majuscule-macos.py",
-    "content": "majuscule-macos.py"
-  },
-  {
-    "title": "majuscule-windows.py",
-    "url": "/portfolio/astuces/autres-os/windows/majuscule-windows.py",
-    "content": "majuscule-windows.py"
-  },
-  {
     "title": "majuscule.py",
     "url": "/linux/scripts/changeurs-casse/majuscule.py",
     "content": "majuscule.py"
@@ -1618,16 +1598,6 @@ var docs = [
     "title": "minuscule-android.py",
     "url": "/android/termux/minuscule-android.py",
     "content": "minuscule-android.py"
-  },
-  {
-    "title": "minuscule-macos.py",
-    "url": "/portfolio/astuces/autres-os/macos/minuscule-macos.py",
-    "content": "minuscule-macos.py"
-  },
-  {
-    "title": "minuscule-windows.py",
-    "url": "/portfolio/astuces/autres-os/windows/minuscule-windows.py",
-    "content": "minuscule-windows.py"
   },
   {
     "title": "minuscule.py",
@@ -2368,16 +2338,6 @@ var docs = [
     "title": "tableau-clipboard-android.py",
     "url": "/android/termux/tableau-clipboard-android.py",
     "content": "tableau-clipboard-android.py"
-  },
-  {
-    "title": "tableau-clipboard-macos.py",
-    "url": "/portfolio/astuces/autres-os/macos/tableau-clipboard-macos.py",
-    "content": "tableau-clipboard-macos.py"
-  },
-  {
-    "title": "tableau-clipboard-windows.py",
-    "url": "/portfolio/astuces/autres-os/windows/tableau-clipboard-windows.py",
-    "content": "tableau-clipboard-windows.py"
   },
   {
     "title": "tableau-csv.html",
