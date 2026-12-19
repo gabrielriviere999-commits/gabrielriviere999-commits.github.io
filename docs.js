@@ -626,6 +626,11 @@ var docs = [
   },
   {
     "title": "configurateur.py",
+    "url": "/linux/scripts/diagramme-batons/configurateur.py",
+    "content": "configurateur.py"
+  },
+  {
+    "title": "configurateur.py",
     "url": "/linux/scripts/tableau-csv/configurateur.py",
     "content": "configurateur.py"
   },
@@ -758,6 +763,11 @@ var docs = [
     "title": "diagramme-batons.html",
     "url": "/outils/diagramme-batons.html",
     "content": "diagramme-batons.html Diagramme en bâtons ASCII Diagramme en bâtons ASCII Données : libellé;valeur A;3 B;7 C;5 D;10 Mettre à jour texte Copier Options Largeur max des barres : Caractère de remplissage : Caractère de fond : Séparateur libellé : Normaliser Exporter Importer Valeurs par défaut Valider l'import Copier Aperçu / texte Mettre à jour données Copier"
+  },
+  {
+    "title": "diagramme-batons.py",
+    "url": "/linux/scripts/diagramme-batons/diagramme-batons.py",
+    "content": "diagramme-batons.py"
   },
   {
     "title": "DiagrammeBatons.java",
