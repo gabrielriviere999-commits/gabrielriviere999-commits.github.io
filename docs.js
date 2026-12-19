@@ -187,7 +187,7 @@ var docs = [
   {
     "title": "astuces.html",
     "url": "/portfolio/astuces.html",
-    "content": "astuces.html Astuces ≡ Accueil BTS Stages Astuces Astuces Cette page rassemble des documentations, outils utilisables directement dans le navigateur, scripts, et applications. Si ce travail vous est utile, vous pouvez le soutenir grâce à un don volontaire. Cela m'aide à continuer à tester, améliorer et ajouter d'autres ressources. 💙 Faire un don via PayPal Linux - Choisir une slide - > □ ↓ Dépôt GitHub Arborescence Android Dépôt GitHub Arborescence Autre OS... Windows tableau-clipboard-windows.py minuscule-windows.py majuscule-windows.py inverser-casse-windows.py macOS tableau-clipboard-macos.py minuscule-macos.py majuscule-macos.py inverser-casse-macos.py Outils HTML"
+    "content": "astuces.html Astuces ≡ Accueil BTS Stages Astuces Astuces Cette page rassemble des documentations, outils utilisables directement dans le navigateur, scripts, et applications. Si ce travail vous est utile, vous pouvez le soutenir grâce à un don volontaire. Cela m'aide à continuer à tester, améliorer et ajouter d'autres ressources. 💙 Faire un don via PayPal Linux - Choisir une slide - > □ ↓ Dépôt GitHub | Arborescence Android Dépôt GitHub | Arborescence Outils HTML"
   },
   {
     "title": "BarreVignettes.java",
@@ -267,7 +267,7 @@ var docs = [
   {
     "title": "bts.html",
     "url": "/portfolio/bts.html",
-    "content": "bts.html BTS ≡ Accueil BTS Stages Astuces BTS Tableau de synthèse Télécharger tableau-synthese-e5-2025.html Veille technologique Infrastructure - Choisir une slide - > □ ↓ HAProxy - Choisir une slide - > □ ↓"
+    "content": "bts.html BTS ≡ Accueil BTS Stages Astuces BTS Tableau de synthèse Télécharger tableau-synthese-e5-2025.html | Veille technologique Infrastructure - Choisir une slide - > □ ↓ HAProxy - Choisir une slide - > □ ↓"
   },
   {
     "title": "BubbleActivity.java",
