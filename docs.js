@@ -255,6 +255,11 @@ var docs = [
     "content": "bg_translucent.xml"
   },
   {
+    "title": "BluetoothController.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/BluetoothController.java",
+    "content": "BluetoothController.java"
+  },
+  {
     "title": "BluetoothHidService.java",
     "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/BluetoothHidService.java",
     "content": "BluetoothHidService.java"
@@ -505,16 +510,6 @@ var docs = [
     "content": "camembert-svg.html Camembert SVG Diagramme circulaire (camembert) SVG Fermer Parts Libellé Val % Couleur Ajouter une part Valider Taille du camembert : Aperçu Code SVG A (33.3%) B (33.3%) C (33.3%) A - 33.3% B - 33.3% C - 33.3% Mettre à jour le camembert Copier"
   },
   {
-    "title": "camping_cilaos_20230210_061857.jpg",
-    "url": "/photos360/la_reunion/camping_cilaos_20230210_061857.jpg",
-    "content": "camping_cilaos_20230210_061857.jpg"
-  },
-  {
-    "title": "camping_cilaos_20230210_091203.jpg",
-    "url": "/photos360/la_reunion/camping_cilaos_20230210_091203.jpg",
-    "content": "camping_cilaos_20230210_091203.jpg"
-  },
-  {
     "title": "CaptureService.java",
     "url": "/android/sources/ExtracteurCouleurs/app/src/main/java/com/gabriel/extracteurcouleurs/CaptureService.java",
     "content": "CaptureService.java"
@@ -670,16 +665,6 @@ var docs = [
     "content": "creer-gif.html Créer GIF Créer GIF Effacer tout Ajouter des images : | Ouvrir un GIF : Prévisualisation ▶ Lire ■ Arrêter Aucune image chargée. Images de l'animation Ajoute des images pour commencer. Options Durée de chaque image : ms Créer et télécharger le GIF En attente. L'export utilise une palette de 256 couleurs (format GIF). Selon les images, certaines nuances peuvent être simplifiées. Bibliothèque GIF https://github.com/deanm/omggif/blob/master/omggif.js"
   },
   {
-    "title": "cryptomeria_la_nouvelle_20231207_153847.jpg",
-    "url": "/photos360/la_reunion/cryptomeria_la_nouvelle_20231207_153847.jpg",
-    "content": "cryptomeria_la_nouvelle_20231207_153847.jpg"
-  },
-  {
-    "title": "cryptomeria_la_nouvelle_20231208_092010.jpg",
-    "url": "/photos360/la_reunion/cryptomeria_la_nouvelle_20231208_092010.jpg",
-    "content": "cryptomeria_la_nouvelle_20231208_092010.jpg"
-  },
-  {
     "title": "cursor_blue.xml",
     "url": "/android/sources/Arbo/app/src/main/res/drawable/cursor_blue.xml",
     "content": "cursor_blue.xml"
@@ -747,7 +732,7 @@ var docs = [
   {
     "title": "dessin-ascii.html",
     "url": "/outils/dessin-ascii.html",
-    "content": "dessin-ascii.html Dessin ASCII l : 0, h : 0 | Édition ← → ↑ ↓ − + | Fichier Fichier Copier Partager Télécharger PNG Fermer Options Options Zone de dessin Taille du texte − + Reset Couleur Scroll auto Loupe Calque Retirer Position ← → ↑ ↓ Reset Taille − + Reset Fermer ? Aide • Copier : tout le texte de la zone de dessin vers le presse-papiers. • Sélecteur de fichiers : le texte d'un fichier dans la zone de dessin, l'ancien texte est supprimé. • Options : zone de dessin (zoom, couleur du texte, calque, loupe.) • Caractère personnalisé pour tracé libre, ligne, rectangle, ellipse, remplir : champ vide = caractère par défaut, espace = gomme. • Rectangle : modèles au choix. Sélection • Déplacer/Dupliquer : changer de place un rectangle de caractères en sélectionnant puis en glissant. • Copier : sélectionner un rectangle de caractères le copie dans le presse-papiers. • Invers H ou V : sélectionner un rectangle de caractères inverse leur position de façon horizontale ou verticale sur eux-mêmes, si la case miroir est cochée, ils se retrouvent copiés en symétrie à droite / bas de l'axe ou à gauche / haut si Gauche / haut est cochée. • Texte libre : ajouter du texte n'importe où sur la zone de dessin sans décaler les autres caractères. • Édition texte : mode édition normale. • Remplir : remplir d'un caractère l'intérieur d'une forme ou caractères identiques. • Gomme : comme tracé libre avec espace. • Annuler / Rétablir : n'importe quelle opération, cliquer 1 fois sur annuler après avoir annulé texte libre, et 2 fois après avoir OK texte libre pour l'annuler. | Tracer Forme Forme Ligne Flèche Rectangle Classique +-| Pointillé .: Arrondi .-| Ondulé ¤~¦ Fancy /=\\| Ellipse Fermer Sélection Sélection Déplacer Dupliquer Copier Miroir Gauche / haut Invers H Invers V Fermer | Texte libre Édition | Remplir | Gomme Annuler Rétablir OK Annuler"
+    "content": "dessin-ascii.html Dessin ASCII l : 0, h : 0 | Édition ← → ↑ ↓ − + | Fichier Fichier Copier Partager Télécharger PNG Fermer Options Options Zone de dessin Taille du texte − + Reset Couleur Scroll auto Loupe Calque Retirer Position ← → ↑ ↓ Reset Taille − + Reset Fermer ? Aide • Copier : tout le texte de la zone de dessin vers le presse-papiers. • Sélecteur de fichiers : le texte d'un fichier dans la zone de dessin, l'ancien texte est supprimé. • Options : zone de dessin (zoom, couleur du texte, calque, loupe.) • Caractère personnalisé pour tracé libre, ligne, rectangle, ellipse, remplir : champ vide = caractère par défaut, espace = gomme. • Rectangle : modèles au choix. Sélection • Déplacer/Dupliquer : changer de place un rectangle de caractères en sélectionnant puis en glissant. • Copier : sélectionner un rectangle de caractères le copie dans le presse-papiers. • Invers H ou V : sélectionner un rectangle de caractères inverse leur position de façon horizontale ou verticale sur eux-mêmes, si la case miroir est cochée, ils se retrouvent copiés en symétrie à droite / bas de l'axe ou à gauche / haut si Gauche / haut est cochée. • Texte libre : ajouter du texte n'importe où sur la zone de dessin sans décaler les autres caractères. • Édition texte : mode édition normale. • Remplir : remplir d'un caractère l'intérieur d'une forme ou caractères identiques. • Gomme : comme tracé libre avec espace. • Annuler / Rétablir : n'importe quelle opération, cliquer 1 fois sur annuler après avoir annulé texte libre, et 2 fois après avoir OK texte libre pour l'annuler. | Tracer Forme Forme Ligne Flèche Rectangle Classique +-| Pointillé .: Arrondi .-| Ondulé ¤~¦ Ellipse Fermer Sélection Sélection Déplacer Dupliquer Copier Miroir Gauche / haut Invers H Invers V Fermer | Texte libre Édition | Remplir | Gomme Annuler Rétablir OK Annuler"
   },
   {
     "title": "dessin-png.html",
@@ -935,6 +920,11 @@ var docs = [
     "content": "frise-chrono-ascii.html Frise Chronologique ASCII Frise chronologique ASCII Évènements Ajouter au début Ajouter à la fin Aperçu / texte Mettre à jour évènements Copier"
   },
   {
+    "title": "GamingActions.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/GamingActions.java",
+    "content": "GamingActions.java"
+  },
+  {
     "title": "GestionFichiers.java",
     "url": "/android/sources/EditeurDeTexte/app/src/main/java/com/gabriel/editeurtexte/GestionFichiers.java",
     "content": "GestionFichiers.java"
@@ -963,26 +953,6 @@ var docs = [
     "title": "google-alertes.jpg",
     "url": "/portfolio/bts/veille-technologique/google-alertes.jpg",
     "content": "google-alertes.jpg"
-  },
-  {
-    "title": "grand_brule_20210430_120657.jpg",
-    "url": "/photos360/la_reunion/grand_brule_20210430_120657.jpg",
-    "content": "grand_brule_20210430_120657.jpg"
-  },
-  {
-    "title": "grand_brule_20221104_172848.jpg",
-    "url": "/photos360/la_reunion/grand_brule_20221104_172848.jpg",
-    "content": "grand_brule_20221104_172848.jpg"
-  },
-  {
-    "title": "grand_brule_20260605_104934.jpg",
-    "url": "/photos360/la_reunion/grand_brule_20260605_104934.jpg",
-    "content": "grand_brule_20260605_104934.jpg"
-  },
-  {
-    "title": "grand_brule_20260605_110135.jpg",
-    "url": "/photos360/la_reunion/grand_brule_20260605_110135.jpg",
-    "content": "grand_brule_20260605_110135.jpg"
   },
   {
     "title": "guacamole-config-ens18.txt",
@@ -1220,6 +1190,16 @@ var docs = [
     "content": "indexeur.jpg"
   },
   {
+    "title": "InputRouter.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/InputRouter.java",
+    "content": "InputRouter.java"
+  },
+  {
+    "title": "InputSender.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/InputSender.java",
+    "content": "InputSender.java"
+  },
+  {
     "title": "install_tesseract.py",
     "url": "/ocr/install_tesseract.py",
     "content": "install_tesseract.py"
@@ -1315,6 +1295,11 @@ var docs = [
     "content": "item_application.xml"
   },
   {
+    "title": "JoystickGaming.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/JoystickGaming.java",
+    "content": "JoystickGaming.java"
+  },
+  {
     "title": "JoystickView.java",
     "url": "/android/sources/EditeurDeTexte/app/src/main/java/com/gabriel/editeurtexte/JoystickView.java",
     "content": "JoystickView.java"
@@ -1328,6 +1313,21 @@ var docs = [
     "title": "jszip.min.js",
     "url": "/outils/libs/jszip.min.js",
     "content": "jszip.min.js"
+  },
+  {
+    "title": "KeyboardLayouts.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/KeyboardLayouts.java",
+    "content": "KeyboardLayouts.java"
+  },
+  {
+    "title": "KeyboardUi.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/KeyboardUi.java",
+    "content": "KeyboardUi.java"
+  },
+  {
+    "title": "KeySpec.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/KeySpec.java",
+    "content": "KeySpec.java"
   },
   {
     "title": "libjpgt.so",
@@ -1650,11 +1650,6 @@ var docs = [
     "content": "OBJLoader.js"
   },
   {
-    "title": "observatoire_des_makes_20230904_103401.jpg",
-    "url": "/photos360/la_reunion/observatoire_des_makes_20230904_103401.jpg",
-    "content": "observatoire_des_makes_20230904_103401.jpg"
-  },
-  {
     "title": "ocr-batch.sh",
     "url": "/linux/scripts/ocr-batch.sh",
     "content": "ocr-batch.sh"
@@ -1753,6 +1748,11 @@ var docs = [
     "title": "PartageFichiersProvider.java",
     "url": "/android/sources/VisionneuseImages/app/src/main/java/com/gabriel/visionneuseimages/PartageFichiersProvider.java",
     "content": "PartageFichiersProvider.java"
+  },
+  {
+    "title": "PavetactileView.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/PavetactileView.java",
+    "content": "PavetactileView.java"
   },
   {
     "title": "photos360.js",
@@ -1913,11 +1913,6 @@ var docs = [
     "title": "QuickTileNormal.java",
     "url": "/android/sources/VisionneuseImages/app/src/main/java/com/gabriel/visionneuseimages/QuickTileNormal.java",
     "content": "QuickTileNormal.java"
-  },
-  {
-    "title": "ravine_blanche_20261004_131931.jpg",
-    "url": "/photos360/la_reunion/ravine_blanche_20261004_131931.jpg",
-    "content": "ravine_blanche_20261004_131931.jpg"
   },
   {
     "title": "README.md",
@@ -2190,59 +2185,9 @@ var docs = [
     "content": "stages.html Stages ≡ Accueil BTS Stages Astuces Stages Collège Bory de Saint-Vincent Ferme équestre de Saint-Philippe Jour Tâches observées ou effectuées Matériaux/Outils utilisés Autonomie Mardi 15 décembre 2020 nettoyer étriers, peigner cheval, observer mon tuteur savon, cuir, éponge, graisse, peignes aide partielle Mercredi 16 décembre 2020 démêler fil, passer le balais, nettoyer selle, ranger piquets savon, cuir, éponge, graisse, balais aide partielle Jeudi 17 décembre 2020 nettoyer abreuvoirs éponge, gros seau aide partielle Vendredi 18 décembre 2020 brosser poney, balayer, monter sur poney brosses, balais, selle, étrier aide partielle Lycée de Vincendo Muta Optique Lundi 24 janvier 2022 : On m'a montré les différents linéaires. À l'entrée à gauche, il y a les solaires avec les rapels de marques au dessus. Il y a aussi le côté enfant, le côté mixte à droite. Et il reste le côté homme et le côté femme. Au fond du magasin il y a les toilettes avec un tableau d'acuité visuelle sur la porte. Juste à côté il y a l'atelier et la salle de repos. Sur le contoir, il y a tous les produits d'entretien pour lentilles et lunettes, il y a les piles auditives et les cordons. Il y a des étuis et des montures dans les tiroirs. Le montage est centralisé à Sainte-Marie. Mardi 25 janvier 2022 : On m'a mit un badge. J'ai regardé quelqu'un parler avec un client et après elle à rhabillé la monture plastique, puis elle l'a nettoyé. Elle a renseigné un client sur ses droits. J'ai revissé la branche, puis j'ai nettoyé les verres. J'ai fait le pointage de la péniche et j'ai appelé le client. J'ai rangé les montures. Mercredi 26 janvier 2022 : J'ai changé les verres d'une monture plastique, puis je l'ai netttoyé. J'ai plié des carnets de vue. J'ai aidé un client à choisir une monture. J'ai rangé les montures. Jeudi 27 janvier 2022 : J'ai changé le verre de la monture métal et rhabillé. J'ai changé le verre de la monture nylor. J'ai rangé les montures. Lundi 31 janvier 2022 : J'ai changé les verres d'une monture plastique. J'ai revissé les vis d'une monture métal. J'ai compté les montures dans une boîte. J'ai rangé les solaires sur les présentoirs et dans les pochettes dans les tiroirs. J'ai détruit des papiers. Mardi 1er février 2022 : J'ai plié des carnets. J'ai détruit du papier. J'ai plié les garanties. Lundi 7 février 2022 : J'ai nettoyé une monture plastique et revissé une branche. J'ai détruit du papier. J'ai fait le pointage des montures. J'ai rangé les papiers et lunettes des clients dans les péniches. Mardi 8 février 2022 : J'ai plié des carnets, j'ai détruit du papier. J'ai nettoyé les lunettes. Mercredi 9 février 2022 : J'ai détruit du papier. J'ai rangé les papiers et lunettes des clients dans les péniches. J'ai rangé toutes les péniches vides dans la nouvelle armoire. Jeudi 10 février 2022 : J'ai mis des gomettes sur les montures en soldes. Lundi 13 juin 2022 : J'ai plié des carnets de vue, rangé les papiers et lunettes des clients dans les péniches, barré les commandes journalières reçues et regroupé par date et nom les péniches. Mardi 14 juin 2022 : J'ai mis les boîtes à lunettes dans les péniches des clients, rangé les papiers et lunettes des clients dans les péniches, revissé la branche d'une monture, plié des carnets de vue. J'ai rangé les carnets de vue dans l'armoire, déballé les cartons et rangé les boîtes à lunettes dans les tiroirs et barré les commandes journalières reçues. J'ai bipé les dossiers des clients, rangé par ordre alphabétique les péniches des clients. Mercredi 15 juin 2022 : j'ai rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Jeudi 16 juin 2022 : J'ai nettoyé les lunettes d'un client, remis les montures sur les présentoirs, rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients. J'ai barré les commandes journalières reçues. J'ai classé par date les péniches, J'ai bipé les dossiers des clients. Vendredi 17 juin 2022 : J'ai plié les garanties, rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Lundi 20 juin 2022 : J'ai revissé les branches des lunettes d'un client et nettoyé les verres, j'ai plié des carnets de vue. j'ai rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues, rangé les péniches par ordre alphabétique. Mardi 21 juin 2022 : J'ai rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. J'ai bipé les dossiers des clients, plié des carnets de vue. Mercredi 22 juin 2022 : J'ai plié les papiers de garanties, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Vendredi 24 juin 2022 : J'ai plié des carnets de vue, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Lundi 27 juin 2022 : J'ai bippé les dossiers, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. J'ai alligné les étiquettes, remplacé le fil d'une monture nylor. Mardi 28 juin 2022 : J'ai revissé et nettoyé les lunettes d'un client, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Mercredi 29 juin 2022 : J'ai bippé les dessiers, plié les papiers de garanties, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Jeudi 30 juin 2022 : J'ai bippé les dossiers des clients, plié les carnets de vue, rangé les papiers et lunettes des clients dans les péniches. J'ai mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Vendredi 1er juillet 2022 : J'ai rangé les papiers et lunettes des clients dans les péniches, mis les boîtes à lunettes dans les péniches des clients, barré les commandes journalières reçues. Optic 2000 Lundi 21 novembre 2022 : J'ai donné les lunettes aux clients, visité les lieux, désinfecté les lunettes avec le stérilisateur, rangé les lunettes sur les présentoirs. Mardi 22 novembre 2022 : J'ai rangé les lunettes sur les présentoirs et dans les tiroirs, étiqueté les nouvelles paires, désinfecté les lunettes avec le stérilisateur. J'ai proposé une monture à un client. J'ai numérisé des papiers. Mercredi 23 novembre 2022 : J'ai numérisé des papiers, désinfecté les lunettes avec le stérilisateur. Jeudi 24 novembre 2022 : J'ai rangé les lunettes sur les présentoirs, on est allés chercher les poscas à optique 2000, j'ai nettoyé les lunettes d'un client. Vendredi 25 novembre 2022 : J'ai désinfecté les lunettes, j'ai rangé les lunettes sur les présentoirs, on est allés peser les enveloppes de la pharmacie. Lundi 28 novembre 2022 : J'ai étiqueté et désinfecté les lunettes, et rangé sur les présentoirs. Mercredi 30 novembre 2022 : J'ai désinfecté les lunettes, et rangé sur les présentoirs. Jeudi 1er décembre 2022 : J'ai rangé les lunettes sur les présentoirs. Vendredi 2 décembre 2022 : J'ai rangé les cartons de la pharmacie. Lundi 5 décembre 2022 : J'ai jetté les cartons avec le pharmacien, j'ai vérifié les papiers. Mardi 6 décembre 2022 : J'ai enlevé les doublons sur les présentoir pour les remplacer par des nouvelles montures, désinfecté et étiqueté les montures. Mercredi 7 décembre 2022 : J'ai vérifié les papiers, on est allé faire les courses à Intermark et acheter des rouleaux thermiques et des trombones à bureau réunion. Jeudi 8 décembre 2022 : J'ai rangé les lunettes sur les présentoirs, désinfecté les lunettes, récupéré les papiers dans l'imprimante et numérisé. Vendredi 9 décembre 2022 : J'ai rangé les lunettes sur les présentoirs. J'ai désinfecté les lunettes. Lundi 12 décembre 2022 : J'ai rangé les lunettes sur les présentoirs. Mardi 13 décembre 2022 : J'ai rangé les lunettes sur les présentoirs. J'ai désinfecté les lunettes. Mercredi 14 décembre 2022 : J'ai désinfecté les lunettes. J'ai numérisé l'ordonnance d'un client. Jeudi 15 décembre 2022 : J'ai désinfecté les lunettes. J'ai rangé les lunettes sur les présentoirs. Vendredi 16 décembre 2022 : J'ai désinfecté les lunettes. J'ai rangé les lunettes sur les présentoirs. Optique de Bourbon Mardi 11 avril 2023 : On m'a montré les différents endroits du magasin, elle m'a dit ce qu'on fait. J'ai assisté à des ventes, rangé les produits sur l'étagère, remplacé la vis d'une lunette d'un client. Mercredi 12 avril 2023 : J'ai rangé les lunettes sur les présentoirs, nettoyé les lunettes et cherché leur étuis. J'ai trié les péniches commandes par date et les péniches livraisons par l'ordre alphabétique. J'ai jeté les cartons dans la poubelle jaune. Jeudi 13 avril 2023 : J'ai remplacé les lunettes manquantes sur les présentoirs, assisté à des ventes, numérisé et imprimé des papiers. Procédures : Archiver les BL (bons de livraisons) - Déverrouiller - Cosium : cliquer sur carré bleu de favoris. - Faire défiler tout en bas de la page. - Cliquer sur consulter dessous achats. - Regarder le BL qui correspond au N° et date. - Après avoir vérifié, cliquer sur archiver. - Faire défiler tout en haut de la page. - CLiquer sur le rectangle archiver. - écrire sur le papier BL : Archivé le : date d'aujourd'hui - Mettre sur la pile BL achivés. Ensuite ranger les montures ainsi que les étuis. Scanner - Déverrouiller l'ordinateur puis cliquer sur cosium. - Regarder sur le devis le nom et le prénom de la personne. - Regarder sa mutuelle. - si CMU : scanner devi(s) - si autre mutuelle (groupama, MGEN): - Tapper nom et prénom du client. - Cocher c07 - Cliquer sur rechercher. - Si il y a plein de dossiers communs, cliquer sur afficher. - Cliquer sur la date en dessous de dossiers lunettes. - Regarder si il y a tous les documents Si il n'y a pas de prise en charge ou d'attestation CMU : Faire imprimer papier Améli, saisir les chiffres dessous son nom sous le NIR. - Cliquer sur valider. - Prendre les papiers. - Mettre dans l'imprimante. - Cliquer sur munérisation. - Appuyer sur bouton départ. - Sur ordinateur, partir sur scan (du bureau) - CLiquer sur le document. - CLic droit, renommer, majuscule devis + améli ou autre + nom et prénom du client. - Retourner sur cosium. - Cliquer sur le petit papier. - Cliquer sur téléchargement avancé. - Cliquer sur téléchargement depuis disque dur. - Type et parcourir pour sélectionner le fichier. - Valider. Améli = fichier client Attestation = CMU = carte mutuelle optique PEC = prise en charge Réceptionner avec rvision - Aller sur le site rvision. - nom d'utilisateur - Cliquer sur valider. - Cliquer sur suivis ateliers. - Cliquer sur réception magasin. - Saisir le code qui est dessous le code barre du papier sur codebarre. - Mettre les dossiers dans les péniches à facturer/appeler. péniche : (boîte où l'on range les lunettes et autres pour les livrer au client) Créer un rendez-vous avec minute pass - Écrire minute dans la barre d'adresse et cliquer sur optique de bourbon. - Cliquer sur accueil magasin. - Cliquer sur planning. - Cliquer sur créer un rendez-vous. - Entrer le nom, prénom, téléphone, code postal et ville du client. - Cliquer sur créer un nouveau client. - Cliquer sur prestation et livraison lunettes. - Cliquer sur collaborateur et conseiller ODB. - Appeler le client pour connaître la date et l'heure. Si il ne répond pas : écrire sur la fiche atelier messagerie vocale la date où on l'a appelé. Cliquer sur fermer (sans créer le rendez-vous). Si il répond on fixe le rendez-vous et sur la fiche atelier on écrit appelé le + la date où on l'a appelé. On clique sur la date + heure voulue et on clique sur créer le rendez-vous. Lycée Pierre Poivre Attestations de stages BTS 1 Mairie de Saint-Philippe Lundi 2 juin 2025 : Découverte des lieux. Mardi 3 juin 2025 : Synthèse de l'histoire de Saint-Philippe. Mercredi 4 juin 2025 : Continuer la synthèse. Jeudi 12 juin 2025 : Lecture magazines de Saint-Philippe. BTS 2 Mairie de Saint-Joseph Mercredi 14 janvier 2026 : J'ai installé MX Linux 23.6 XFCE sur un PC portable Asus et en suite j'ai fait des recherches sur Guacamole, bastion et Wazuh. Jeudi 15 janvier 2026 : Dans un bureau informatique qui sert aux personnes qui ont besoins de faire leurs papiers etc..., j'ai changé l'ordre de boot d'une machine (mettre Ubuntu en premier) pour qu'elle puisse démarrer car sa pile bios se décharge rapidement ce qui a fait que la config du bios a été reset, il y avait un _ qui clignottait en boucle. Configuration du réseau et installation de Guacamole sur la machine Guacamole mise à disposition sur le Proxmox. Problèmes rencontrés : Les .jar étaient absents dans l'archive du module JDBC. Interface Web : Erreur HTTP 404 – /guacamole introuvable. Vendredi 16 janvier 2026 : J'ai continué l'installation de Guacamole (sans le module JDBC) et j'ai réussi à me connecter à l'interface web SSH. Lundi 19 janvier 2026 : J'ai procédé à l'installation de la partie JDBC de Guacamole. Mardi 20 janvier 2026 : Suppression de Guacamole pour le réinstaller avec JDBC en suivant cette doc https://www.it-connect.fr/tuto-apache-guacamole-bastion-rdp-ssh-debian/#III_Installer_Apache_Guacamole_sur_Debian en l'adaptant pour Ubuntu 24.04 Mercredi 21 janvier 2026 : J'ai ajouté la doc Installer_Guacamole_avec_JDBC.txt sur mon portfolio. J'ai ajouté une page de recherche de fichiers à mon portfolio. Vendredi 23 janvier 2026 : Mise à jour de Guacamole 1.5.5 vers 1.6.0, il faut installer les extensions TOTP, Recording Storage, partage de fichiers. Problèmes rencontrés : permissions de Tomcat 9 qui empêchait son démarrage et l'interface Web était inaccessible. Après installation et configuration de TOTP, j'ai pu mettre mon identifiant/motdepasse sur le web, il m'a demandé un QR Code une seule fois, j'ai installé FreeOTP sur mon téléphone puis le code ne fonctionne pas. Résolution : - Dans le fichier /etc/guacamole/guacamole.properties : Effacer auth-provider: net.sourceforge.guacamole.net.auth.mysql.MySQLAuthenticationProvider Remplacer totp-mode: time-based par totp-mode: sha1 - sudo rm /etc/guacamole/extensions/guacamole-auth-jdbc-mysql-1.5.5.jar Lundi 26 janvier 2026 : Je suis allé sur PageSpeed Insights pour tester les performances de mon site. J'ai testé la connexion SFTP avec la machine Guacamole et Debian 13. Mardi 27 janvier 2026 : J'ai mieux adapté mon site pour les mobiles. Mercredi 28 - Vendredi 30 janvier 2026 : J'ai testé mes scripts de tableau ascii et inverseur de casse sur des VM Windows 8.1, 10 et un pc Windows 11, ils fonctionnent mais les caractères avec accents et autres posent problème. Lundi 2 - Vendredi 6 février 2026 : J'ai fait 3 pages Web, ce sont des outils : Tableau ASCII, Remplacer texte et Convertisseur d'unités. Onglet Astuces → Outils HTML Mercredi 11 février 2026 : Installation de Wazuh Indexer + Manager + Dashboard (Ubuntu 24.04) Lundi 16 - Vendredi 20 février 2026 : Réinstallation de Wazuh à la bonne version à échoué, alors réinstallation de Wazuh avec Docker. - Choisir une slide - > □ ↓"
   },
   {
-    "title": "sterose_anse_des_cascades_20230323_161054.jpg",
-    "url": "/photos360/la_reunion/sterose_anse_des_cascades_20230323_161054.jpg",
-    "content": "sterose_anse_des_cascades_20230323_161054.jpg"
-  },
-  {
-    "title": "sterose_anse_des_cascades_20230323_161705.jpg",
-    "url": "/photos360/la_reunion/sterose_anse_des_cascades_20230323_161705.jpg",
-    "content": "sterose_anse_des_cascades_20230323_161705.jpg"
-  },
-  {
-    "title": "sterose_anse_des_cascades_20230323_162145.jpg",
-    "url": "/photos360/la_reunion/sterose_anse_des_cascades_20230323_162145.jpg",
-    "content": "sterose_anse_des_cascades_20230323_162145.jpg"
-  },
-  {
-    "title": "sterose_anse_des_cascades_20230323_163422.jpg",
-    "url": "/photos360/la_reunion/sterose_anse_des_cascades_20230323_163422.jpg",
-    "content": "sterose_anse_des_cascades_20230323_163422.jpg"
-  },
-  {
-    "title": "sterose_port_20230930_113820.jpg",
-    "url": "/photos360/la_reunion/sterose_port_20230930_113820.jpg",
-    "content": "sterose_port_20230930_113820.jpg"
-  },
-  {
-    "title": "stjoseph_ancienne_usine_20260926_135034.jpg",
-    "url": "/photos360/la_reunion/stjoseph_ancienne_usine_20260926_135034.jpg",
-    "content": "stjoseph_ancienne_usine_20260926_135034.jpg"
-  },
-  {
-    "title": "stjoseph_jardin20decembre_20240706_122013.jpg",
-    "url": "/photos360/la_reunion/stjoseph_jardin20decembre_20240706_122013.jpg",
-    "content": "stjoseph_jardin20decembre_20240706_122013.jpg"
-  },
-  {
-    "title": "stjoseph_manapany_20230709_161124.jpg",
-    "url": "/photos360/la_reunion/stjoseph_manapany_20230709_161124.jpg",
-    "content": "stjoseph_manapany_20230709_161124.jpg"
-  },
-  {
     "title": "STLLoader.js",
     "url": "/outils/libs/visionneuse3d/STLLoader.js",
     "content": "STLLoader.js"
-  },
-  {
-    "title": "stphilippe_20250906_125201.jpg",
-    "url": "/photos360/la_reunion/stphilippe_20250906_125201.jpg",
-    "content": "stphilippe_20250906_125201.jpg"
-  },
-  {
-    "title": "stphilippe_port_20221028_181030.jpg",
-    "url": "/photos360/la_reunion/stphilippe_port_20221028_181030.jpg",
-    "content": "stphilippe_port_20221028_181030.jpg"
   },
   {
     "title": "strings.xml",
@@ -2352,7 +2297,7 @@ var docs = [
   {
     "title": "tableau-csv.html",
     "url": "/outils/tableau-csv.html",
-    "content": "tableau-csv.html Tableau CSV Tableau CSV CSV Custom Plus TL: TM: TR: ML: MM: MR: BL: BM: BR: V : H : hBorderHeader : Exporter style Importer style Valider l'import Copier Fancy Custom Plus TL: TR: BL: BR: V : H : hBorderHeader : SEP : SEP_LEFT : SEP_RIGHT : Exporter style Importer style Valider l'import Copier Classique +-| Classique (en-tête) Pointillé .: Arrondi .-|:+' Ondulé ¤~¦ Unicode ╠═ Box ├─ Custom Custom Plus Fancy //=\\\\|| Fancy (en-tête) Fancy bubble o8(_)8O Fancy Custom Plus Markdown |- HTML BBCode Wikitable AsciiDoc Org‑mode LaTeX tabular JSON array YAML list Séparateur : Largeur max : Valeurs par défaut ? Aide • Séparateur : sépare les données du tableau en entrée. • Largeur max : les mots passent à la ligne dans la cellule, laisser vide pour supprimer la limite de largeur. Note : Les textes coupés sur plusieurs lignes sont fusionnés avec des espaces alors la conversion n'est pas totalement réversible. ⚠ Ne pas utiliser le même caractère ni | pour données et bordure verticale lors du passage tableau à CSV. • Pour un gros fichier, utiliser le bouton d'importation plutôt que les champs de texte, si le téléchargement auto ne se fait pas, cliquer sur télécharger table. Convertir en tableau Copier Inverser lignes et colonnes Effacer tout 12px Tableau Convertir en CSV Copier 12px ⓘ Unicode et Box : risque de décalages élevés pour l'affichage du tableau notamment sur Android. ⓘ Conversion en CSV limitée à : Fancy, Fancy (en-tête), Fancy bubble, Fancy Custom Plus"
+    "content": "tableau-csv.html Tableau CSV Tableau CSV CSV Custom Plus TL: TM: TR: ML: MM: MR: BL: BM: BR: V : H : hBorderHeader : Exporter style Importer style Valider l'import Copier Poutre Custom Plus TL: TR: BL: BR: V : H : hBorderHeader : SEP : SEP_LEFT : SEP_RIGHT : Exporter style Importer style Valider l'import Copier Classique +-| Classique (en-tête) Pointillé .: Arrondi .-|:+' Ondulé ¤~¦ Unicode ╠═ Box ├─ Custom Custom Plus Poutre //=\\\\|| Poutre (en-tête) Poutre bulle o8(_)8O Poutre Custom Plus Markdown |- HTML BBCode Wikitable AsciiDoc Org‑mode LaTeX tabular JSON array YAML list Séparateur : Largeur max : Valeurs par défaut ? Aide • Séparateur : sépare les données du tableau en entrée. • Largeur max : les mots passent à la ligne dans la cellule, laisser vide pour supprimer la limite de largeur. Note : Les textes coupés sur plusieurs lignes sont fusionnés avec des espaces alors la conversion n'est pas totalement réversible. ⚠ Ne pas utiliser le même caractère ni | pour données et bordure verticale lors du passage tableau à CSV. • Pour un gros fichier, utiliser le bouton d'importation plutôt que les champs de texte, si le téléchargement auto ne se fait pas, cliquer sur télécharger table. Convertir en tableau Copier Inverser lignes et colonnes Effacer tout 12px Tableau Convertir en CSV Copier 12px ⓘ Unicode et Box : risque de décalages élevés pour l'affichage du tableau notamment sur Android. ⓘ Conversion en CSV limitée à : Poutre, Poutre (en-tête), Poutre bulle, Poutre Custom Plus"
   },
   {
     "title": "tableau-csv.py",
@@ -2440,6 +2385,11 @@ var docs = [
     "content": "transparence20.sh"
   },
   {
+    "title": "UiHelper.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/UiHelper.java",
+    "content": "UiHelper.java"
+  },
+  {
     "title": "usage-action-clavier-bluetooth.html",
     "url": "/android/applications/usage-action-clavier-bluetooth.html",
     "content": "usage-action-clavier-bluetooth.html Arborescence HID_Usage_Dec HID_Usage_Hex Touche_Physique Categorie Linux_Keycode Android_KeyEvent_Const Android_Code_Dec Android_Code_Hex Notes 0 0x00 Reserved (No event indicated) Systeme/Erreur KEY_RESERVED KEYCODE_UNKNOWN 0 0x0000 Aucun evenement 1 0x01 Keyboard ErrorRollOver Systeme/Erreur KEY_UNKNOWN KEYCODE_UNKNOWN 0 0x0000 Trop de touches pressees simultanement (ghosting) 2 0x02 Keyboard POSTFail Systeme/Erreur KEY_UNKNOWN KEYCODE_UNKNOWN 0 0x0000 Erreur auto-test materiel du clavier 3 0x03 Keyboard ErrorUndefined Systeme/Erreur KEY_UNKNOWN KEYCODE_UNKNOWN 0 0x0000 Erreur materielle indeterminee 4 0x04 Touche A Alphabet KEY_A KEYCODE_A 29 0x001D Q en AZERTY 5 0x05 Touche B Alphabet KEY_B KEYCODE_B 30 0x001E Identique QWERTY/AZERTY 6 0x06 Touche C Alphabet KEY_C KEYCODE_C 31 0x001F Identique QWERTY/AZERTY 7 0x07 Touche D Alphabet KEY_D KEYCODE_D 32 0x0020 Identique QWERTY/AZERTY 8 0x08 Touche E Alphabet KEY_E KEYCODE_E 33 0x0021 Identique QWERTY/AZERTY 9 0x09 Touche F Alphabet KEY_F KEYCODE_F 34 0x0022 Identique QWERTY/AZERTY 10 0x0A Touche G Alphabet KEY_G KEYCODE_G 35 0x0023 Identique QWERTY/AZERTY 11 0x0B Touche H Alphabet KEY_H KEYCODE_H 36 0x0024 Identique QWERTY/AZERTY 12 0x0C Touche I Alphabet KEY_I KEYCODE_I 37 0x0025 Identique QWERTY/AZERTY 13 0x0D Touche J Alphabet KEY_J KEYCODE_J 38 0x0026 Identique QWERTY/AZERTY 14 0x0E Touche K Alphabet KEY_K KEYCODE_K 39 0x0027 Identique QWERTY/AZERTY 15 0x0F Touche L Alphabet KEY_L KEYCODE_L 40 0x0028 Identique QWERTY/AZERTY 16 0x10 Touche M Alphabet KEY_M KEYCODE_M 41 0x0029 Virgule (?) en AZERTY 17 0x11 Touche N Alphabet KEY_N KEYCODE_N 42 0x002A Identique QWERTY/AZERTY 18 0x12 Touche O Alphabet KEY_O KEYCODE_O 43 0x002B Identique QWERTY/AZERTY 19 0x13 Touche P Alphabet KEY_P KEYCODE_P 44 0x002C Identique QWERTY/AZERTY 20 0x14 Touche Q Alphabet KEY_Q KEYCODE_Q 45 0x002D A en AZERTY 21 0x15 Touche R Alphabet KEY_R KEYCODE_R 46 0x002E Identique QWERTY/AZERTY 22 0x16 Touche S Alphabet KEY_S KEYCODE_S 47 0x002F Identique QWERTY/AZERTY 23 0x17 Touche T Alphabet KEY_T KEYCODE_T 48 0x0030 Identique QWERTY/AZERTY 24 0x18 Touche U Alphabet KEY_U KEYCODE_U 49 0x0031 Identique QWERTY/AZERTY 25 0x19 Touche V Alphabet KEY_V KEYCODE_V 50 0x0032 Identique QWERTY/AZERTY 26 0x1A Touche W Alphabet KEY_W KEYCODE_W 51 0x0033 Z en AZERTY 27 0x1B Touche X Alphabet KEY_X KEYCODE_X 52 0x0034 Identique QWERTY/AZERTY 28 0x1C Touche Y Alphabet KEY_Y KEYCODE_Y 53 0x0035 Identique QWERTY/AZERTY 29 0x1D Touche Z Alphabet KEY_Z KEYCODE_Z 54 0x0036 W en AZERTY 30 0x1E Chiffre 1 Chiffres KEY_1 KEYCODE_1 8 0x0008 &amp; / 1 en AZERTY 31 0x1F Chiffre 2 Chiffres KEY_2 KEYCODE_2 9 0x0009 e accent aigu / 2 en AZERTY 32 0x20 Chiffre 3 Chiffres KEY_3 KEYCODE_3 10 0x000A \"\"\" / 3 en AZERTY\" 33 0x21 Chiffre 4 Chiffres KEY_4 KEYCODE_4 11 0x000B ' / 4 en AZERTY 34 0x22 Chiffre 5 Chiffres KEY_5 KEYCODE_5 12 0x000C ( / 5 en AZERTY 35 0x23 Chiffre 6 Chiffres KEY_6 KEYCODE_6 13 0x000D - / 6 en AZERTY 36 0x24 Chiffre 7 Chiffres KEY_7 KEYCODE_7 14 0x000E e accent grave / 7 en AZERTY 37 0x25 Chiffre 8 Chiffres KEY_8 KEYCODE_8 15 0x000F _ / 8 en AZERTY 38 0x26 Chiffre 9 Chiffres KEY_9 KEYCODE_9 16 0x0010 c cedille / 9 en AZERTY 39 0x27 Chiffre 0 Chiffres KEY_0 KEYCODE_0 7 0x0007 a accent grave / 0 en AZERTY 40 0x28 Entree (Return / Enter) Controle KEY_ENTER KEYCODE_ENTER 66 0x0042 Validation principale 41 0x29 Echap (Escape) Controle KEY_ESC KEYCODE_ESCAPE 111 0x006F Annulation / Retour 42 0x2A Retour arriere (Backspace) Controle KEY_BACKSPACE KEYCODE_DEL 67 0x0043 Effacement arriere 43 0x2B Tabulation (Tab) Controle KEY_TAB KEYCODE_TAB 61 0x003D Tabulation 44 0x2C Espace (Spacebar) Controle KEY_SPACE KEYCODE_SPACE 62 0x003E Barre d'espace (Android 62 = Espace) 45 0x2D Tiret / Souligne (- _) Ponctuation KEY_MINUS KEYCODE_MINUS 69 0x0045 ) et degre sur AZERTY 46 0x2E Egal / Plus (= +) Ponctuation KEY_EQUAL KEYCODE_EQUALS 70 0x0046 = et + sur AZERTY 47 0x2F Crochet ouvrant ([ {) Ponctuation KEY_LEFTBRACE KEYCODE_LEFT_BRACKET 71 0x0047 Accent circonflexe / trema sur AZERTY 48 0x30 Crochet fermant (] }) Ponctuation KEY_RIGHTBRACE KEYCODE_RIGHT_BRACKET 72 0x0048 $ et livre sterling sur AZERTY 49 0x31 Antislash (\\ |) Ponctuation KEY_BACKSLASH KEYCODE_BACKSLASH 73 0x0049 * et micro sur AZERTY (ANSI) 50 0x32 Diese / Tilde Non-US (# ~) Ponctuation KEY_BACKSLASH KEYCODE_BACKSLASH 73 0x0049 * et micro sur claviers ISO 51 0x33 Point-virgule (; :) Ponctuation KEY_SEMICOLON KEYCODE_SEMICOLON 74 0x004A Touche M sur AZERTY 52 0x34 \"Apostrophe (' \"\")\" Ponctuation KEY_APOSTROPHE KEYCODE_APOSTROPHE 75 0x004B u accent grave / % sur AZERTY 53 0x35 Accent grave / Tilde (` ~) Ponctuation KEY_GRAVE KEYCODE_GRAVE 68 0x0044 Touche exposant 2 en haut a gauche AZERTY 54 0x36 Virgule (, &lt;) Ponctuation KEY_COMMA KEYCODE_COMMA 55 0x0037 ; et . sur AZERTY 55 0x37 Point (. &gt;) Ponctuation KEY_DOT KEYCODE_PERIOD 56 0x0038 : et / sur AZERTY 56 0x38 Slash (/ ?) Ponctuation KEY_SLASH KEYCODE_SLASH 76 0x004C ! et paragraphe sur AZERTY 57 0x39 Verr. Maj (Caps Lock) Controle KEY_CAPSLOCK KEYCODE_CAPS_LOCK 115 0x0073 Verrouillage majuscules 58 0x3A F1 Fonction KEY_F1 KEYCODE_F1 131 0x0083 Touche de fonction F1 59 0x3B F2 Fonction KEY_F2 KEYCODE_F2 132 0x0084 Touche de fonction F2 60 0x3C F3 Fonction KEY_F3 KEYCODE_F3 133 0x0085 Touche de fonction F3 61 0x3D F4 Fonction KEY_F4 KEYCODE_F4 134 0x0086 Touche de fonction F4 62 0x3E F5 Fonction KEY_F5 KEYCODE_F5 135 0x0087 Touche F5 (HID 62 -&gt; Android 135) 63 0x3F F6 Fonction KEY_F6 KEYCODE_F6 136 0x0088 Touche de fonction F6 64 0x40 F7 Fonction KEY_F7 KEYCODE_F7 137 0x0089 Touche de fonction F7 65 0x41 F8 Fonction KEY_F8 KEYCODE_F8 138 0x008A Touche de fonction F8 66 0x42 F9 Fonction KEY_F9 KEYCODE_F9 139 0x008B Touche de fonction F9 67 0x43 F10 Fonction KEY_F10 KEYCODE_F10 140 0x008C Touche de fonction F10 68 0x44 F11 Fonction KEY_F11 KEYCODE_F11 141 0x008D Touche de fonction F11 69 0x45 F12 Fonction KEY_F12 KEYCODE_F12 142 0x008E Touche de fonction F12 70 0x46 Impr. Ecran (Print Screen) Systeme KEY_SYSRQ KEYCODE_SYSRQ 120 0x0078 Capture d'ecran / SysRq 71 0x47 Arret defil. (Scroll Lock) Controle KEY_SCROLLLOCK KEYCODE_SCROLL_LOCK 116 0x0074 Arret defilement 72 0x48 Pause / Attn (Pause / Break) Controle KEY_PAUSE KEYCODE_BREAK 121 0x0079 Pause / Break 73 0x49 Inser (Insert) Edition KEY_INSERT KEYCODE_INSERT 124 0x007C Mode insertion 74 0x4A Debut (Home) Navigation KEY_HOME KEYCODE_MOVE_HOME 122 0x007A Debut de ligne / document 75 0x4B Page Prec. (Page Up) Navigation KEY_PAGEUP KEYCODE_PAGE_UP 92 0x005C Page precedente 76 0x4C Suppr (Delete Forward) Edition KEY_DELETE KEYCODE_FORWARD_DEL 112 0x0070 Suppression avant 77 0x4D Fin (End) Navigation KEY_END KEYCODE_MOVE_END 123 0x007B Fin de ligne / document 78 0x4E Page Suiv. (Page Down) Navigation KEY_PAGEDOWN KEYCODE_PAGE_DOWN 93 0x005D Page suivante 79 0x4F Fleche Droite (Right Arrow) Navigation KEY_RIGHT KEYCODE_DPAD_RIGHT 22 0x0016 Direction droite 80 0x50 Fleche Gauche (Left Arrow) Navigation KEY_LEFT KEYCODE_DPAD_LEFT 21 0x0015 Direction gauche 81 0x51 Fleche Bas (Down Arrow) Navigation KEY_DOWN KEYCODE_DPAD_DOWN 20 0x0014 Direction bas 82 0x52 Fleche Haut (Up Arrow) Navigation KEY_UP KEYCODE_DPAD_UP 19 0x0013 Direction haut 83 0x53 Verr. Num (Num Lock) Pave Numerique KEY_NUMLOCK KEYCODE_NUM_LOCK 143 0x008F Verrouillage pave numerique 84 0x54 Pave / (Keypad Divide) Pave Numerique KEY_KPSLASH KEYCODE_NUMPAD_DIVIDE 154 0x009A Division pave numerique 85 0x55 Pave * (Keypad Multiply) Pave Numerique KEY_KPASTERISK KEYCODE_NUMPAD_MULTIPLY 155 0x009B Multiplication pave numerique 86 0x56 Pave - (Keypad Subtract) Pave Numerique KEY_KPMINUS KEYCODE_NUMPAD_SUBTRACT 156 0x009C Soustraction pave numerique 87 0x57 Pave + (Keypad Add) Pave Numerique KEY_KPPLUS KEYCODE_NUMPAD_ADD 157 0x009D Addition pave numerique 88 0x58 Pave Entree (Keypad Enter) Pave Numerique KEY_KPENTER KEYCODE_NUMPAD_ENTER 160 0x00A0 Entree pave numerique 89 0x59 Pave 1 / Fin Pave Numerique KEY_KP1 KEYCODE_NUMPAD_1 145 0x0091 1 pave numerique 90 0x5A Pave 2 / Bas Pave Numerique KEY_KP2 KEYCODE_NUMPAD_2 146 0x0092 2 pave numerique 91 0x5B Pave 3 / Page Suiv Pave Numerique KEY_KP3 KEYCODE_NUMPAD_3 147 0x0093 3 pave numerique 92 0x5C Pave 4 / Gauche Pave Numerique KEY_KP4 KEYCODE_NUMPAD_4 148 0x0094 4 pave numerique 93 0x5D Pave 5 Pave Numerique KEY_KP5 KEYCODE_NUMPAD_5 149 0x0095 5 pave numerique 94 0x5E Pave 6 / Droite Pave Numerique KEY_KP6 KEYCODE_NUMPAD_6 150 0x0096 6 pave numerique 95 0x5F Pave 7 / Debut Pave Numerique KEY_KP7 KEYCODE_NUMPAD_7 151 0x0097 7 pave numerique 96 0x60 Pave 8 / Haut Pave Numerique KEY_KP8 KEYCODE_NUMPAD_8 152 0x0098 8 pave numerique 97 0x61 Pave 9 / Page Prec Pave Numerique KEY_KP9 KEYCODE_NUMPAD_9 153 0x0099 9 pave numerique 98 0x62 Pave 0 / Inser Pave Numerique KEY_KP0 KEYCODE_NUMPAD_0 144 0x0090 0 pave numerique 99 0x63 Pave . / Suppr Pave Numerique KEY_KPDOT KEYCODE_NUMPAD_DOT 158 0x009E Point pave numerique 100 0x64 Touche Non-US \\ | (&lt; &gt; sur AZERTY) Ponctuation ISO KEY_102ND KEYCODE_BACKSLASH 73 0x0049 Touche &lt; et &gt; a gauche du W sur AZERTY 101 0x65 Menu Contextuel (Application) Systeme KEY_COMPOSE KEYCODE_MENU 82 0x0052 Touche clic droit / menu 102 0x66 Alimentation (Power) Systeme KEY_POWER KEYCODE_POWER 26 0x001A Bouton mise en veille / extinction 103 0x67 Pave = (Keypad Equals) Pave Numerique KEY_KPEQUAL KEYCODE_NUMPAD_EQUALS 161 0x00A1 Egal pave numerique (claviers Mac/Sun) 104 0x68 F13 Fonction Rare KEY_F13 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 105 0x69 F14 Fonction Rare KEY_F14 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 106 0x6A F15 Fonction Rare KEY_F15 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 107 0x6B F16 Fonction Rare KEY_F16 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 108 0x6C F17 Fonction Rare KEY_F17 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 109 0x6D F18 Fonction Rare KEY_F18 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 110 0x6E F19 Fonction Rare KEY_F19 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 111 0x6F F20 Fonction Rare KEY_F20 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 112 0x70 F21 Fonction Rare KEY_F21 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 113 0x71 F22 Fonction Rare KEY_F22 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 114 0x72 F23 Fonction Rare KEY_F23 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 115 0x73 F24 Fonction Rare KEY_F24 NON_MAPPE_PAR_DEFAUT Non mappe sur Android standard (necessite fichier .kl) 116 0x74 Executer (Execute) Systeme Rare KEY_OPEN NON_MAPPE_PAR_DEFAUT Anciens terminaux Unix/Sun 117 0x75 Aide (Help) Systeme Rare KEY_HELP KEYCODE_HELP 259 0x0103 Touche Aide 118 0x76 Menu (Menu) Systeme Rare KEY_PROPS KEYCODE_MENU 82 0x0052 Menu materiel 119 0x77 Selectionner (Select) Systeme Rare KEY_FRONT KEYCODE_BUTTON_SELECT 109 0x006D Selection 120 0x78 Stop (Stop) Media Rare KEY_STOP KEYCODE_MEDIA_STOP 86 0x0056 Arret / Stop 121 0x79 Repeter (Again / Redo) Edition Rare KEY_AGAIN NON_MAPPE_PAR_DEFAUT Repeter l'action 122 0x7A Annuler (Undo) Edition Rare KEY_UNDO NON_MAPPE_PAR_DEFAUT Annuler l'action 123 0x7B Couper (Cut) Edition Rare KEY_CUT KEYCODE_CUT 277 0x0115 Couper (Android 6.0+) 124 0x7C Copier (Copy) Edition Rare KEY_COPY KEYCODE_COPY 278 0x0116 Copier (Android 6.0+) 125 0x7D Coller (Paste) Edition Rare KEY_PASTE KEYCODE_PASTE 279 0x0117 Coller (Android 6.0+) 126 0x7E Rechercher (Find) Systeme Rare KEY_FIND KEYCODE_SEARCH 84 0x0054 Recherche 127 0x7F Muet (Mute) Media KEY_MUTE KEYCODE_VOLUME_MUTE 164 0x00A4 Couper le son 128 0x80 Volume + (Volume Up) Media KEY_VOLUMEUP KEYCODE_VOLUME_UP 24 0x0018 Augmenter le volume 129 0x81 Volume - (Volume Down) Media KEY_VOLUMEDOWN KEYCODE_VOLUME_DOWN 25 0x0019 Baisser le volume 130 0x82 Verrouillage Caps Lock Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Pour claviers a verrouillage mecanique 131 0x83 Verrouillage Num Lock Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Pour claviers a verrouillage mecanique 132 0x84 Verrouillage Scroll Lock Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Pour claviers a verrouillage mecanique 133 0x85 Pave Virgule (Keypad Comma) Pave Numerique Rare KEY_KPCOMMA KEYCODE_NUMPAD_COMMA 159 0x009F Separateur millier/decimal (claviers japonais) 134 0x86 Pave Egal AS/400 Pave Numerique Rare KEY_KPEQUAL KEYCODE_NUMPAD_EQUALS 161 0x00A1 Terminaux IBM AS/400 135 0x87 International 1 (Ro) International KEY_RO KEYCODE_RO 217 0x00D9 Clavier japonais JIS (underscore / barre oblique) 136 0x88 International 2 (Katakana/Hiragana) International KEY_KATAKANAHIRAGANA KEYCODE_KANA 218 0x00DA Bascule Kana japonais 137 0x89 International 3 (Yen) International KEY_YEN KEYCODE_YEN 216 0x00D8 Symbole Yen japonais 138 0x8A International 4 (Henkan) International KEY_HENKAN KEYCODE_HENKAN 214 0x00D6 Conversion Kanji japonais 139 0x8B International 5 (Muhenkan) International KEY_MUHENKAN KEYCODE_MUHENKAN 213 0x00D5 Non-conversion japonais 140 0x8C International 6 (KPJPComma) International KEY_KPJPCOMMA KEYCODE_NUMPAD_COMMA 159 0x009F Virgule pave japonais 141 0x8D International 7 International KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve international 142 0x8E International 8 International KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve international 143 0x8F International 9 International KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve international 144 0x90 LANG 1 (Hangul / Kana) Langue KEY_HANGEUL KEYCODE_KANA 218 0x00DA Bascule Coreen Hangul ou Kana 145 0x91 LANG 2 (Hanja / Eisu) Langue KEY_HANJA KEYCODE_EISU 212 0x00D4 Conversion Coreen Hanja ou Alphanumerique 146 0x92 LANG 3 (Katakana) Langue KEY_KATAKANA KEYCODE_KANA 218 0x00DA Mode Katakana 147 0x93 LANG 4 (Hiragana) Langue KEY_HIRAGANA KEYCODE_KANA 218 0x00DA Mode Hiragana 148 0x94 LANG 5 (Zenkaku/Hankaku) Langue KEY_ZENKAKUHANKAKU KEYCODE_ZENKAKU_HANKAKU 211 0x00D3 Pleine largeur / demi-largeur japonais 149 0x95 LANG 6 Langue KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve langue 150 0x96 LANG 7 Langue KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve langue 151 0x97 LANG 8 Langue KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve langue 152 0x98 LANG 9 Langue KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Reserve langue 153 0x99 Effacement Alternatif (Alt Erase) Edition Rare KEY_ALTERASE NON_MAPPE_PAR_DEFAUT Terminaux specifiques 154 0x9A SysReq / Attention Systeme Rare KEY_SYSRQ KEYCODE_SYSRQ 120 0x0078 Requete systeme 155 0x9B Annuler (Cancel) Systeme Rare KEY_CANCEL NON_MAPPE_PAR_DEFAUT Annulation terminal 156 0x9C Effacer (Clear) Edition Rare KEY_CLEAR KEYCODE_CLEAR 28 0x001C Effacer champ / ecran 157 0x9D Precedent (Prior) Navigation Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux IBM 158 0x9E Retour (Return) Controle Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Distinct de Enter sur certains terminaux 159 0x9F Separateur (Separator) Controle Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Separateur de champ 160 0xA0 Out Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux mainframe 161 0xA1 Oper Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux mainframe 162 0xA2 Clear / Again Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux mainframe 163 0xA3 CrSel / Props Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux mainframe 164 0xA4 ExSel Systeme Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Terminaux mainframe 176 0xB0 Pave 00 Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Claviers comptables / caisse 177 0xB1 Pave 000 Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Claviers comptables / caisse 178 0xB2 Separateur Milliers Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Selon parametres regionaux 179 0xB3 Separateur Decimal Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Selon parametres regionaux 180 0xB4 Unite Monetaire Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Symbole devise 181 0xB5 Sous-unite Monetaire Pave Numerique Rare KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Centimes 182 0xB6 Pave ( (Parenthese ouvrante) Pave Scientifique KEY_KPLEFTPAREN KEYCODE_NUMPAD_LEFT_PAREN 162 0x00A2 Calculatrices / terminaux 183 0xB7 Pave ) (Parenthese fermante) Pave Scientifique KEY_KPRIGHTPAREN KEYCODE_NUMPAD_RIGHT_PAREN 163 0x00A3 Calculatrices / terminaux 184 0xB8 Pave { (Accolade ouvrante) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Claviers programmeurs 185 0xB9 Pave } (Accolade fermante) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Claviers programmeurs 186 0xBA Pave Tabulation Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Tabulation pave 187 0xBB Pave Retour Arriere Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Backspace pave 188 0xBC Pave Hex A Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 189 0xBD Pave Hex B Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 190 0xBE Pave Hex C Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 191 0xBF Pave Hex D Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 192 0xC0 Pave Hex E Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 193 0xC1 Pave Hex F Pave Hexadecimal KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Saisie hexadecimale 194 0xC2 Pave XOR Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Operateur logique XOR 195 0xC3 Pave ^ (Puissance) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Exposant 196 0xC4 Pave % (Pourcentage) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Pourcentage 197 0xC5 Pave &lt; (Inferieur) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Comparaison 198 0xC6 Pave &gt; (Superieur) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Comparaison 199 0xC7 Pave &amp; (ET bit-a-bit) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Operateur AND 200 0xC8 Pave &amp;&amp; (ET logique) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Operateur logique AND 201 0xC9 Pave | (OU bit-a-bit) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Operateur OR 202 0xCA Pave || (OU logique) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Operateur logique OR 203 0xCB Pave : (Deux-points) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Deux-points 204 0xCC Pave # (Diese) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Diese 205 0xCD Pave Espace Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Espace pave 206 0xCE Pave @ (Arobase) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Arobase 207 0xCF Pave ! (Exclamation) Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Negation / Factorielle 208 0xD0 Pave Memory Store Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Memoire calculatrice 209 0xD1 Pave Memory Recall Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Rappel memoire 210 0xD2 Pave Memory Clear Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Effacer memoire 211 0xD3 Pave Memory Add (M+) Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Ajouter a la memoire 212 0xD4 Pave Memory Subtract (M-) Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Soustraire de la memoire 213 0xD5 Pave Memory Multiply Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Multiplier memoire 214 0xD6 Pave Memory Divide Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Diviser memoire 215 0xD7 Pave +/- (Changement signe) Pave Calculatrice KEY_KPPLUSMINUS NON_MAPPE_PAR_DEFAUT Inversion de signe 216 0xD8 Pave Clear (C) Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Effacer tout 217 0xD9 Pave Clear Entry (CE) Pave Calculatrice KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Effacer saisie en cours 218 0xDA Pave Binary Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Mode binaire 219 0xDB Pave Octal Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Mode octal 220 0xDC Pave Decimal Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Mode decimal 221 0xDD Pave Hexadecimal Pave Scientifique KEY_UNKNOWN NON_MAPPE_PAR_DEFAUT Mode hexadecimal 224 0xE0 Ctrl Gauche (Left Control) Modificateur KEY_LEFTCTRL KEYCODE_CTRL_LEFT 113 0x0071 Controle gauche 225 0xE1 Maj Gauche (Left Shift) Modificateur KEY_LEFTSHIFT KEYCODE_SHIFT_LEFT 59 0x003B Majuscule gauche 226 0xE2 Alt Gauche (Left Alt) Modificateur KEY_LEFTALT KEYCODE_ALT_LEFT 57 0x0039 Alt gauche 227 0xE3 Windows / Cmd Gauche (Left GUI) Modificateur KEY_LEFTMETA KEYCODE_META_LEFT 117 0x0075 Touche Super / Windows / Command gauche 228 0xE4 Ctrl Droit (Right Control) Modificateur KEY_RIGHTCTRL KEYCODE_CTRL_RIGHT 114 0x0072 Controle droit 229 0xE5 Maj Droite (Right Shift) Modificateur KEY_RIGHTSHIFT KEYCODE_SHIFT_RIGHT 60 0x003C Majuscule droite 230 0xE6 Alt Gr / Alt Droit (Right Alt) Modificateur KEY_RIGHTALT KEYCODE_ALT_RIGHT 58 0x003A AltGr sur AZERTY 231 0xE7 Windows / Cmd Droit (Right GUI) Modificateur KEY_RIGHTMETA KEYCODE_META_RIGHT 118 0x0076 Touche Super / Windows / Command droit"
@@ -2453,11 +2403,6 @@ var docs = [
     "title": "villagemanoir_20261017.png",
     "url": "/photos360/minecraft/monde_20261017villagemanoir/villagemanoir_20261017.png",
     "content": "villagemanoir_20261017.png"
-  },
-  {
-    "title": "vincendo_container_20240817_135505.jpg",
-    "url": "/photos360/la_reunion/vincendo_container_20240817_135505.jpg",
-    "content": "vincendo_container_20240817_135505.jpg"
   },
   {
     "title": "visionneuse-images.apk",
@@ -2493,6 +2438,11 @@ var docs = [
     "title": "WifiClient.java",
     "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/WifiClient.java",
     "content": "WifiClient.java"
+  },
+  {
+    "title": "WifiController.java",
+    "url": "/android/sources/ClavierBluetooth/app/src/main/java/com/gabriel/clavierbluetooth/WifiController.java",
+    "content": "WifiController.java"
   },
   {
     "title": "worker.min.js",
