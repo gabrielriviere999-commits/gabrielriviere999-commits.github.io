@@ -1755,6 +1755,11 @@ var docs = [
     "content": "PavetactileView.java"
   },
   {
+    "title": "pdfjs.zip",
+    "url": "/android/sources/VisionneuseImages/app/src/main/assets/pdfjs.zip",
+    "content": "pdfjs.zip"
+  },
+  {
     "title": "photos360.js",
     "url": "/photos360/photos360.js",
     "content": "photos360.js"
