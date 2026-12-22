@@ -7,7 +7,7 @@ import urllib.request
 OWNER = "gabrielriviere999-commits"
 ROOT_REPO = f"{OWNER}.github.io"
 OUTPUT_FILE = "docs.js"
-TEXT_EXTENSIONS = (".html", ".txt")
+TEXT_EXTENSIONS = (".html", ".txt", ".md")
 IGNORE_FILES = {OUTPUT_FILE, "search.html", "arbo.html", "404.html"}
 IGNORE_DIRS = {"__pycache__"}
 
