@@ -195,6 +195,11 @@ var docs = [
     "content": "BarreVignettes.java"
   },
   {
+    "title": "bg_dialog.xml",
+    "url": "/android/sources/EditeurDeTexte/app/src/main/res/drawable/bg_dialog.xml",
+    "content": "bg_dialog.xml"
+  },
+  {
     "title": "bg_translucent.xml",
     "url": "/android/sources/Arbo/app/src/main/res/drawable/bg_translucent.xml",
     "content": "bg_translucent.xml"
@@ -2217,6 +2222,11 @@ var docs = [
   {
     "title": "styles.xml",
     "url": "/android/sources/ClavierBluetooth/app/src/main/res/values/styles.xml",
+    "content": "styles.xml"
+  },
+  {
+    "title": "styles.xml",
+    "url": "/android/sources/EditeurDeTexte/app/src/main/res/values-v21/styles.xml",
     "content": "styles.xml"
   },
   {
